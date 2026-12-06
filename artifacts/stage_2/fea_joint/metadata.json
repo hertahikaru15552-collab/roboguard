@@ -1,0 +1,37 @@
+{
+  "source": "artifacts/stage_2/guarded.npy",
+  "load_kind": "joint_command",
+  "coordinate_frame": "synthetic model joint axes, positive along increasing q",
+  "reference_point": "joint 0 and joint 1 generalized coordinates",
+  "channel_units": {
+    "t": "s",
+    "tau_safe_0_Nm": "N·m",
+    "tau_safe_1_Nm": "N·m"
+  },
+  "requested_window_s": [
+    0.74,
+    0.8
+  ],
+  "sampled_window_s": [
+    0.74,
+    0.8
+  ],
+  "samples": 61,
+  "sampling_rate_Hz": 999.9999999999991,
+  "effective_sampling_rate_Hz": 999.9999999999991,
+  "uniform_sampling": true,
+  "peak_by_absolute_value": {
+    "tau_safe_0_Nm": {
+      "time_s": 0.795,
+      "value": 8.45027640616378,
+      "absolute_value": 8.45027640616378
+    },
+    "tau_safe_1_Nm": {
+      "time_s": 0.795,
+      "value": -4.6940481553154205,
+      "absolute_value": 4.6940481553154205
+    }
+  },
+  "time_basis": "original timestamps, no resampling",
+  "loads_csv_sha256": "3be52d8a507b30354472ac17c8a2e4db8a244bc8ed1788e5684e3e1193d6d068"
+}

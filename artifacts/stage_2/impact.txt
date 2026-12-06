@@ -1,0 +1,6 @@
+enabled_frames=2000 dof=2 dt_s=0.001
+metric                       Raw      RoboGuard    reduction
+max_abs_dtau_Nm_s       16658.301      300.000     98.199%
+p99_abs_dtau_Nm_s        4744.955      300.000     93.677%
+D_rel(p=3,base=low)   345.093261     6.241423     98.191%
+D_rel(p=10/3,base=low)   468.313158     8.417162     98.203%

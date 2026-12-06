@@ -1,0 +1,7 @@
+/events/write_split [rosbag2_interfaces/msg/WriteSplitEvent]
+/parameter_events [rcl_interfaces/msg/ParameterEvent]
+/roboguard/control_signal_legged [roboguard_go2_node/msg/ProtectedCommand]
+/roboguard/raw_control_legged [roboguard_go2_node/msg/RawPlan]
+/roboguard/state_legged [roboguard_go2_node/msg/RobotState]
+/roboguard/telemetry [roboguard_go2_node/msg/Telemetry]
+/rosout [rcl_interfaces/msg/Log]

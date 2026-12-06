@@ -1,0 +1,6 @@
+find_path(MJ_INCLUDE mujoco/mujoco.h PATHS "${MUJOCO_ROOT}/include" REQUIRED NO_DEFAULT_PATH)
+find_library(MJ_LIBRARY mujoco PATHS "${MUJOCO_ROOT}/lib" REQUIRED NO_DEFAULT_PATH)
+find_package(yaml-cpp CONFIG REQUIRED)
+add_executable(ur5e_trial main.cpp scene.cpp controller.cpp)
+target_include_directories(ur5e_trial SYSTEM PRIVATE "${MJ_INCLUDE}")
+target_link_libraries(ur5e_trial PRIVATE roboguard_core "${MJ_LIBRARY}" yaml-cpp)

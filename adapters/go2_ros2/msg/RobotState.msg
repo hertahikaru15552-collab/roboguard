@@ -1,0 +1,9 @@
+uint64 sequence
+float64 stamp
+float64 dt
+float64[12] q
+float64[12] dq
+float64 tilt_rad
+bool enable
+bool reset
+bool external_estop

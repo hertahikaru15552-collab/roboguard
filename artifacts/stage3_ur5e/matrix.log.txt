@@ -1,0 +1,3 @@
+native trials: executed=78 verified_skip=0
+FEA: tilted_wipe--delay_60--raw t=1.263s peak_dF=1434200.945 N/s; samples=101 sha256=0e89deab5b8aa5c2d13732fabd65e53326c67a38bcebb6283e5d55012c56837a
+runs=78 labels={'PASS': 31, 'DEGRADED_SAFE': 6, 'FAIL_LIMIT_HIT': 4, 'FAIL_ESTOP': 2, 'FAIL_TORQUE_SPIKE': 20, 'FAIL_CONTACT_LOSS': 6, 'FAIL_SINGULARITY': 9}

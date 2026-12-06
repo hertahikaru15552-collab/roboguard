@@ -1,0 +1,16 @@
+# Stage 3 simulation settings. Joint order matches the read-only MJCF.
+joints: [shoulder_pan, shoulder_lift, elbow, wrist_1, wrist_2, wrist_3]
+q_min: [-6.28319, -6.28319, -3.1415, -6.28319, -6.28319, -6.28319]
+q_max: [6.28319, 6.28319, 3.1415, 6.28319, 6.28319, 6.28319]
+q_soft_min: [-5.8, -5.8, -2.85, -5.8, -5.8, -5.8]
+q_soft_max: [5.8, 5.8, 2.85, 5.8, 5.8, 5.8]
+tau_max: [100, 100, 80, 17, 17, 17]
+dtau_max: [8000, 8000, 5000, 1300, 1300, 1300]
+dq_max: [3.14, 3.14, 3.14, 3.14, 3.14, 3.14]
+power_max: [230, 230, 160, 45, 45, 45]
+kd: [18, 20, 12, 2, 2, 1]
+age_soft: 0.010
+age_hard: 0.040
+recovery_ticks: 20
+degraded_target_scale: 1.0
+degraded_rate_scale: 0.5

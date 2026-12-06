@@ -1,0 +1,13 @@
+
+Files:             topics_0.db3
+Bag size:          3.7 MiB
+Storage id:        sqlite3
+Duration:          2.960907371s
+Start:             Dec  6 2026 15:36:20.770516853 (1796542580.770516853)
+End:               Dec  6 2026 15:36:23.731424224 (1796542583.731424224)
+Messages:          14394
+Topic information: Topic: /roboguard/control_signal_legged | Type: roboguard_go2_node/msg/ProtectedCommand | Count: 3601 | Serialization Format: cdr
+                   Topic: /roboguard/raw_control_legged | Type: roboguard_go2_node/msg/RawPlan | Count: 3592 | Serialization Format: cdr
+                   Topic: /roboguard/state_legged | Type: roboguard_go2_node/msg/RobotState | Count: 3600 | Serialization Format: cdr
+                   Topic: /roboguard/telemetry | Type: roboguard_go2_node/msg/Telemetry | Count: 3601 | Serialization Format: cdr
+

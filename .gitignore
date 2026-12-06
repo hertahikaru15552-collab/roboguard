@@ -1,0 +1,24 @@
+/build*/
+/.venv/
+__pycache__/
+*.pyc
+/artifacts/**/*.log
+/artifacts/**/*.bin
+!/artifacts/stage_0_build.log
+
+# Keep the local native traces for replay; publish compact reports and the selected FEA window.
+/artifacts/stage3_ur5e/.runner.lock
+/artifacts/stage3_ur5e/runs/*/telemetry.csv
+/artifacts/stage3_ur5e/runs/*/wrench.csv
+/artifacts/stage3_ur5e/runs/*/applied.npy
+
+# Stage 4 high-rate traces and raw DDS recordings are generated locally.
+/artifacts/stage4_go2/.runner.lock
+/artifacts/stage4_go2/runs/*/telemetry.csv
+/artifacts/stage4_go2/runs/*/*_wrench.csv
+/artifacts/stage4_go2/runs/*/applied.npy
+/artifacts/stage4_go2/ros/*/*/telemetry.csv
+/artifacts/stage4_go2/ros/*/*/*_wrench.csv
+/artifacts/stage4_go2/ros/*/*/dds_samples.csv
+/artifacts/stage4_go2/ros/*/*/record-*/
+/artifacts/stage4_go2/ros/*/*/roslog/

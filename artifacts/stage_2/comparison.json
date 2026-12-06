@@ -1,0 +1,415 @@
+{
+  "experiment": {
+    "dt_s": 0.001,
+    "duration_s": 2.0,
+    "dof": 2,
+    "dtau_max_Nm_s": [
+      300.0,
+      240.0
+    ],
+    "data": "synthetic joint commands; q=dq=0; first frame disabled",
+    "extension": "/home/alain/projects/roboguard/build-Release/roboguard_py.cpython-310-x86_64-linux-gnu.so"
+  },
+  "raw_vs_low": {
+    "metadata": {
+      "physical_scope": "同几何、同载荷路径、同材料假设下的相对关节力矩载荷谱指标。输入为关节侧输出指令力矩；结果不代表绝对应力（MPa）或绝对循环寿命。",
+      "exponents": {
+        "3": 3.0,
+        "10/3": 3.3333333333333335
+      },
+      "formula": "sum(n*(range/2)^p)_case / sum(n*(range/2)^p)_baseline",
+      "tau_max_Nm": [
+        40.0,
+        40.0
+      ],
+      "joint_order": [
+        "joint_0",
+        "joint_1"
+      ],
+      "history": "open segments split at disabled frames and sampling gaps",
+      "rms": "dt-weighted mean square over enabled frames; equal joint weights",
+      "saturation": "abs(tau_safe) >= (1-1e-12)*tau_max; machine = any joint",
+      "shock": "absolute recorded dtau_dt; sample P99, linear interpolation, pooled axes",
+      "machine_damage": "ratio of summed joint damage proxies, common axis order assumed",
+      "zero_baseline_or_empty_case": "undefined D_rel is JSON null"
+    },
+    "case": {
+      "source": "artifacts/stage_2/raw.npy",
+      "frames": 2001,
+      "enabled_frames": 2000,
+      "enabled_segments": 1,
+      "enabled_seconds": 2.000000000000001,
+      "joints": [
+        {
+          "peak_abs_tau_Nm": 23.107346792852752,
+          "rms_tau_Nm": 7.853486786071262,
+          "max_abs_dtau_Nm_s": 16658.30087874785,
+          "p99_abs_dtau_Nm_s": 4745.950988757468,
+          "saturation_ms": 0.0,
+          "damage_sum": {
+            "3": 62020.13073368307,
+            "10/3": 125510.1578786248
+          },
+          "axis": 0,
+          "name": "joint_0",
+          "cycle_count": 134.5,
+          "D_rel": {
+            "3": 399.30005312873277,
+            "10/3": 535.9920742211432
+          }
+        },
+        {
+          "peak_abs_tau_Nm": 16.219947757155907,
+          "rms_tau_Nm": 5.5339601166014445,
+          "max_abs_dtau_Nm_s": 11691.15329378973,
+          "p99_abs_dtau_Nm_s": 3338.4026110603527,
+          "saturation_ms": 0.0,
+          "damage_sum": {
+            "3": 21891.09269297496,
+            "10/3": 39726.46250302203
+          },
+          "axis": 1,
+          "name": "joint_1",
+          "cycle_count": 135.5,
+          "D_rel": {
+            "3": 249.23514993304673,
+            "10/3": 334.7658465224898
+          }
+        }
+      ],
+      "machine": {
+        "peak_abs_tau_Nm": 23.107346792852752,
+        "rms_tau_Nm": 6.793451599560101,
+        "max_abs_dtau_Nm_s": 16658.30087874785,
+        "p99_abs_dtau_Nm_s": 4744.954955986872,
+        "saturation_ms": 0.0,
+        "damage_sum": {
+          "3": 83911.22342665803,
+          "10/3": 165236.62038164682
+        },
+        "cycle_count": 270.0,
+        "D_rel": {
+          "3": 345.0932611040609,
+          "10/3": 468.3131583885423
+        }
+      }
+    },
+    "baseline": {
+      "source": "artifacts/stage_2/low_frequency.npy",
+      "frames": 2001,
+      "enabled_frames": 2000,
+      "enabled_segments": 1,
+      "enabled_seconds": 2.000000000000001,
+      "joints": [
+        {
+          "peak_abs_tau_Nm": 3.5,
+          "rms_tau_Nm": 2.474873734152916,
+          "max_abs_dtau_Nm_s": 43.981139591743826,
+          "p99_abs_dtau_Nm_s": 43.97419445994745,
+          "saturation_ms": 0.0,
+          "damage_sum": {
+            "3": 155.32211991388849,
+            "10/3": 234.1642048737478
+          },
+          "axis": 0,
+          "name": "joint_0",
+          "cycle_count": 4.5
+        },
+        {
+          "peak_abs_tau_Nm": 2.5,
+          "rms_tau_Nm": 1.7677669529663684,
+          "max_abs_dtau_Nm_s": 47.122959622284846,
+          "p99_abs_dtau_Nm_s": 47.117378694443396,
+          "saturation_ms": 0.0,
+          "damage_sum": {
+            "3": 87.83308734283936,
+            "10/3": 118.66940106255186
+          },
+          "axis": 1,
+          "name": "joint_1",
+          "cycle_count": 6.5
+        }
+      ],
+      "machine": {
+        "peak_abs_tau_Nm": 3.5,
+        "rms_tau_Nm": 2.1505813167606562,
+        "max_abs_dtau_Nm_s": 47.122959622284846,
+        "p99_abs_dtau_Nm_s": 47.095150188324396,
+        "saturation_ms": 0.0,
+        "damage_sum": {
+          "3": 243.15520725672786,
+          "10/3": 352.83360593629965
+        },
+        "cycle_count": 11.0
+      }
+    }
+  },
+  "guard_vs_low": {
+    "metadata": {
+      "physical_scope": "同几何、同载荷路径、同材料假设下的相对关节力矩载荷谱指标。输入为关节侧输出指令力矩；结果不代表绝对应力（MPa）或绝对循环寿命。",
+      "exponents": {
+        "3": 3.0,
+        "10/3": 3.3333333333333335
+      },
+      "formula": "sum(n*(range/2)^p)_case / sum(n*(range/2)^p)_baseline",
+      "tau_max_Nm": [
+        40.0,
+        40.0
+      ],
+      "joint_order": [
+        "joint_0",
+        "joint_1"
+      ],
+      "history": "open segments split at disabled frames and sampling gaps",
+      "rms": "dt-weighted mean square over enabled frames; equal joint weights",
+      "saturation": "abs(tau_safe) >= (1-1e-12)*tau_max; machine = any joint",
+      "shock": "absolute recorded dtau_dt; sample P99, linear interpolation, pooled axes",
+      "machine_damage": "ratio of summed joint damage proxies, common axis order assumed",
+      "zero_baseline_or_empty_case": "undefined D_rel is JSON null"
+    },
+    "case": {
+      "source": "artifacts/stage_2/guarded.npy",
+      "frames": 2001,
+      "enabled_frames": 2000,
+      "enabled_segments": 1,
+      "enabled_seconds": 2.000000000000001,
+      "joints": [
+        {
+          "peak_abs_tau_Nm": 15.800000000000304,
+          "rms_tau_Nm": 6.163191869136091,
+          "max_abs_dtau_Nm_s": 300.0,
+          "p99_abs_dtau_Nm_s": 300.0,
+          "saturation_ms": 0.0,
+          "damage_sum": {
+            "3": 1066.056032809619,
+            "10/3": 2178.1131617042497
+          },
+          "axis": 0,
+          "name": "joint_0",
+          "cycle_count": 129.5,
+          "D_rel": {
+            "3": 6.863517143602256,
+            "10/3": 9.301648656670661
+          }
+        },
+        {
+          "peak_abs_tau_Nm": 11.109220851487553,
+          "rms_tau_Nm": 4.269010890376234,
+          "max_abs_dtau_Nm_s": 240.0,
+          "p99_abs_dtau_Nm_s": 240.0,
+          "saturation_ms": 0.0,
+          "damage_sum": {
+            "3": 451.5785047215883,
+            "10/3": 791.7445998534901
+          },
+          "axis": 1,
+          "name": "joint_1",
+          "cycle_count": 130.5,
+          "D_rel": {
+            "3": 5.1413256482598575,
+            "10/3": 6.67185131773062
+          }
+        }
+      ],
+      "machine": {
+        "peak_abs_tau_Nm": 15.800000000000304,
+        "rms_tau_Nm": 5.301386045079914,
+        "max_abs_dtau_Nm_s": 300.0,
+        "p99_abs_dtau_Nm_s": 300.0,
+        "saturation_ms": 0.0,
+        "damage_sum": {
+          "3": 1517.6345375312071,
+          "10/3": 2969.8577615577397
+        },
+        "cycle_count": 260.0,
+        "D_rel": {
+          "3": 6.241423141429416,
+          "10/3": 8.417162400607372
+        }
+      }
+    },
+    "baseline": {
+      "source": "artifacts/stage_2/low_frequency.npy",
+      "frames": 2001,
+      "enabled_frames": 2000,
+      "enabled_segments": 1,
+      "enabled_seconds": 2.000000000000001,
+      "joints": [
+        {
+          "peak_abs_tau_Nm": 3.5,
+          "rms_tau_Nm": 2.474873734152916,
+          "max_abs_dtau_Nm_s": 43.981139591743826,
+          "p99_abs_dtau_Nm_s": 43.97419445994745,
+          "saturation_ms": 0.0,
+          "damage_sum": {
+            "3": 155.32211991388849,
+            "10/3": 234.1642048737478
+          },
+          "axis": 0,
+          "name": "joint_0",
+          "cycle_count": 4.5
+        },
+        {
+          "peak_abs_tau_Nm": 2.5,
+          "rms_tau_Nm": 1.7677669529663684,
+          "max_abs_dtau_Nm_s": 47.122959622284846,
+          "p99_abs_dtau_Nm_s": 47.117378694443396,
+          "saturation_ms": 0.0,
+          "damage_sum": {
+            "3": 87.83308734283936,
+            "10/3": 118.66940106255186
+          },
+          "axis": 1,
+          "name": "joint_1",
+          "cycle_count": 6.5
+        }
+      ],
+      "machine": {
+        "peak_abs_tau_Nm": 3.5,
+        "rms_tau_Nm": 2.1505813167606562,
+        "max_abs_dtau_Nm_s": 47.122959622284846,
+        "p99_abs_dtau_Nm_s": 47.095150188324396,
+        "saturation_ms": 0.0,
+        "damage_sum": {
+          "3": 243.15520725672786,
+          "10/3": 352.83360593629965
+        },
+        "cycle_count": 11.0
+      }
+    }
+  },
+  "guard_vs_raw": {
+    "metadata": {
+      "physical_scope": "同几何、同载荷路径、同材料假设下的相对关节力矩载荷谱指标。输入为关节侧输出指令力矩；结果不代表绝对应力（MPa）或绝对循环寿命。",
+      "exponents": {
+        "3": 3.0,
+        "10/3": 3.3333333333333335
+      },
+      "formula": "sum(n*(range/2)^p)_case / sum(n*(range/2)^p)_baseline",
+      "tau_max_Nm": [
+        40.0,
+        40.0
+      ],
+      "joint_order": [
+        "joint_0",
+        "joint_1"
+      ],
+      "history": "open segments split at disabled frames and sampling gaps",
+      "rms": "dt-weighted mean square over enabled frames; equal joint weights",
+      "saturation": "abs(tau_safe) >= (1-1e-12)*tau_max; machine = any joint",
+      "shock": "absolute recorded dtau_dt; sample P99, linear interpolation, pooled axes",
+      "machine_damage": "ratio of summed joint damage proxies, common axis order assumed",
+      "zero_baseline_or_empty_case": "undefined D_rel is JSON null"
+    },
+    "case": {
+      "source": "artifacts/stage_2/guarded.csv",
+      "frames": 2001,
+      "enabled_frames": 2000,
+      "enabled_segments": 1,
+      "enabled_seconds": 2.000000000000001,
+      "joints": [
+        {
+          "peak_abs_tau_Nm": 15.800000000000304,
+          "rms_tau_Nm": 6.163191869136091,
+          "max_abs_dtau_Nm_s": 300.0,
+          "p99_abs_dtau_Nm_s": 300.0,
+          "saturation_ms": 0.0,
+          "damage_sum": {
+            "3": 1066.056032809619,
+            "10/3": 2178.1131617042497
+          },
+          "axis": 0,
+          "name": "joint_0",
+          "cycle_count": 129.5,
+          "D_rel": {
+            "3": 0.017188871100373947,
+            "10/3": 0.01735407873369584
+          }
+        },
+        {
+          "peak_abs_tau_Nm": 11.109220851487553,
+          "rms_tau_Nm": 4.269010890376234,
+          "max_abs_dtau_Nm_s": 240.0,
+          "p99_abs_dtau_Nm_s": 240.0,
+          "saturation_ms": 0.0,
+          "damage_sum": {
+            "3": 451.5785047215883,
+            "10/3": 791.7445998534901
+          },
+          "axis": 1,
+          "name": "joint_1",
+          "cycle_count": 130.5,
+          "D_rel": {
+            "3": 0.020628413165803446,
+            "10/3": 0.01992990440045502
+          }
+        }
+      ],
+      "machine": {
+        "peak_abs_tau_Nm": 15.800000000000304,
+        "rms_tau_Nm": 5.301386045079914,
+        "max_abs_dtau_Nm_s": 300.0,
+        "p99_abs_dtau_Nm_s": 300.0,
+        "saturation_ms": 0.0,
+        "damage_sum": {
+          "3": 1517.6345375312071,
+          "10/3": 2969.8577615577397
+        },
+        "cycle_count": 260.0,
+        "D_rel": {
+          "3": 0.01808619247290184,
+          "10/3": 0.017973363015403383
+        }
+      }
+    },
+    "baseline": {
+      "source": "artifacts/stage_2/raw.npy",
+      "frames": 2001,
+      "enabled_frames": 2000,
+      "enabled_segments": 1,
+      "enabled_seconds": 2.000000000000001,
+      "joints": [
+        {
+          "peak_abs_tau_Nm": 23.107346792852752,
+          "rms_tau_Nm": 7.853486786071262,
+          "max_abs_dtau_Nm_s": 16658.30087874785,
+          "p99_abs_dtau_Nm_s": 4745.950988757468,
+          "saturation_ms": 0.0,
+          "damage_sum": {
+            "3": 62020.13073368307,
+            "10/3": 125510.1578786248
+          },
+          "axis": 0,
+          "name": "joint_0",
+          "cycle_count": 134.5
+        },
+        {
+          "peak_abs_tau_Nm": 16.219947757155907,
+          "rms_tau_Nm": 5.5339601166014445,
+          "max_abs_dtau_Nm_s": 11691.15329378973,
+          "p99_abs_dtau_Nm_s": 3338.4026110603527,
+          "saturation_ms": 0.0,
+          "damage_sum": {
+            "3": 21891.09269297496,
+            "10/3": 39726.46250302203
+          },
+          "axis": 1,
+          "name": "joint_1",
+          "cycle_count": 135.5
+        }
+      ],
+      "machine": {
+        "peak_abs_tau_Nm": 23.107346792852752,
+        "rms_tau_Nm": 6.793451599560101,
+        "max_abs_dtau_Nm_s": 16658.30087874785,
+        "p99_abs_dtau_Nm_s": 4744.954955986872,
+        "saturation_ms": 0.0,
+        "damage_sum": {
+          "3": 83911.22342665803,
+          "10/3": 165236.62038164682
+        },
+        "cycle_count": 270.0
+      }
+    }
+  }
+}

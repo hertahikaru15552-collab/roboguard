@@ -1,0 +1,5 @@
+1915dfca13a6d4d659107a3ec5a6649773df9d77 clean /mnt/c/Users/Administrator/Documents/GitHub/ur5e-motion-control
+df194da310bc7d7cd03a2748c64fadc81d2f8fb0 clean /mnt/c/Users/Administrator/Documents/GitHub/go2-mpc-validation
+8f1e93df5fad480c8e316366934903d3b036b9e9 clean /mnt/c/Users/Administrator/Documents/GitHub/g1-delay-lab
+5831ef2647bfaa3092a4d12ad3c4ff48989c3fb6 clean /home/alain/projects/Quadruped-PyMPC
+816f1569888798ab715a92d4215635b32dd0f4cb clean /home/alain/projects/qpympc-stage6

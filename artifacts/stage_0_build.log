@@ -1,0 +1,43 @@
+++ command -v python
++ cmake -S . -B build -DCMAKE_BUILD_TYPE=Debug -DPython_EXECUTABLE=/home/alain/projects/roboguard/.venv/bin/python
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found Python: /home/alain/projects/roboguard/.venv/bin/python (found suitable version "3.10.12", minimum required is "3") found components: Interpreter Development.Module 
+-- Performing Test HAS_FLTO
+-- Performing Test HAS_FLTO - Success
+-- Found pybind11: /usr/include (found version "2.9.1")
+-- Looking for C++ include pthread.h
+-- Looking for C++ include pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/alain/projects/roboguard/build
++ cmake --build build --parallel 2
+[ 25%] Building CXX object CMakeFiles/roboguard_smoke.dir/core/tests/smoke.cpp.o
+[ 50%] Building CXX object CMakeFiles/roboguard_py.dir/bindings/python/module.cpp.o
+[ 75%] Linking CXX executable roboguard_smoke
+[ 75%] Built target roboguard_smoke
+[100%] Linking CXX shared module roboguard_py.cpython-310-x86_64-linux-gnu.so
+[100%] Built target roboguard_py
++ ctest --test-dir build --output-on-failure
+Internal ctest changing into directory: /home/alain/projects/roboguard/build
+Test project /home/alain/projects/roboguard/build
+    Start 1: Scaffold.FixedSizeEigenWithCpp20
+1/2 Test #1: Scaffold.FixedSizeEigenWithCpp20 ...   Passed    0.00 sec
+    Start 2: Python.Import
+2/2 Test #2: Python.Import ......................   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   0.01 sec
++ cd build
++ python -c 'import roboguard_py'
++ cd build
++ python -c 'import roboguard_py; print(roboguard_py.__file__)'
+/home/alain/projects/roboguard/build/roboguard_py.cpython-310-x86_64-linux-gnu.so

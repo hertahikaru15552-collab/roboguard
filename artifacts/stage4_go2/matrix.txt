@@ -1,0 +1,3 @@
+native trials: executed=96 verified_skip=0
+FEA: trot--extreme--raw foot=RR t=1.889 s; exports=6
+runs=96 labels={'PASS': 66, 'DEGRADED_SAFE': 12, 'FALL': 14, 'TRACKING_LOSS': 4}

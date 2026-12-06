@@ -1,0 +1,4 @@
+Starting >>> roboguard_go2_node
+Finished <<< roboguard_go2_node [17.9s]
+
+Summary: 1 package finished [18.2s]

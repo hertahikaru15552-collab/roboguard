@@ -1,0 +1,18 @@
+{
+  "task": "tilted_wipe", "mode": "clamp_only", "seed": 1355687020,
+  "contact_rate": 1,
+  "contact_shock_time_s": 0.128,
+  "damping_frames": 0,
+  "degraded_frames": 0,
+  "disabled_frames": 1,
+  "estop_frames": 0,
+  "force_rmse_N": 0.12561358536859601,
+  "hard_limit_frames": 0,
+  "hardware_clip_frames": 0,
+  "peak_contact_dF_N_s": 13989.182964800284,
+  "peak_speed_rad_s": 0.94857058925819926,
+  "score_start_s": 1,
+  "stale_rejections": 0,
+  "steps": 4000,
+  "tracking_rmse_mm": 0.76392929248292096
+}

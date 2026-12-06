@@ -1,0 +1,34 @@
+seed: 361517
+guardrail: ../ur5e_guardrail.yaml
+model_xml: /mnt/c/Users/Administrator/Documents/GitHub/ur5e-motion-control/mjctrl/universal_robots_ur5e/ur5e.xml
+modes: [raw, clamp_only, roboguard]
+tasks:
+  tilted_wipe: 4000
+  near_singular: 2000
+# All times in ms on a 1 kHz command stream. Defaults are in FaultConfig.
+common:
+  nominal: {}
+  delay_4: {delay_ms: 4}
+  delay_16: {delay_ms: 16}
+  delay_60: {delay_ms: 60}
+  jitter: {delay_ms: 8, jitter_ms: 8}
+  loss: {loss_prob: 0.25}
+  blackout: {burst_start_ms: 700, burst_ms: 140}
+  replay: {reorder_prob: 0.40, replay_lag_ms: 18}
+  noise: {q_noise_rad: 0.002, dq_noise_rad_s: 0.08}
+  payload: {payload_kg: 0.8}
+  combined: {delay_ms: 12, jitter_ms: 6, loss_prob: 0.1, reorder_prob: 0.15, q_noise_rad: 0.001, dq_noise_rad_s: 0.04, payload_kg: 0.4}
+specific:
+  tilted_wipe:
+    stiff_contact: {contact_stiffness_scale: 2.0}
+    dry: {friction_coefficient: 0.15}
+    steep_dry: {tilt_offset_deg: 3, friction_coefficient: 0.375}
+  near_singular:
+    wrist_blackout: {burst_start_ms: 350, burst_ms: 200, q_noise_rad: 0.002}
+classifier:
+  contact_min: 0.90
+  singular_sigma_m: 0.035
+  excessive_speed_rad_s: 3.14
+  singular_rmse_mm: 15
+  torque_spike_Nm_s: 20000
+fea_half_window_s: 0.05

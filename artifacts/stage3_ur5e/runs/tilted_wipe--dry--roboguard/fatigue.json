@@ -1,0 +1,270 @@
+{
+  "baseline": {
+    "enabled_frames": 3999,
+    "enabled_seconds": 3.9990000000000014,
+    "enabled_segments": 1,
+    "frames": 4000,
+    "joints": [
+      {
+        "axis": 0,
+        "cycle_count": 5.5,
+        "damage_sum": {
+          "10/3": 5.461194180254427,
+          "3": 4.686554170405543
+        },
+        "max_abs_dtau_Nm_s": 13.303134341806965,
+        "name": "joint_0",
+        "p99_abs_dtau_Nm_s": 13.091913278712623,
+        "peak_abs_tau_Nm": 2.123184791686423,
+        "rms_tau_Nm": 0.770500710811519,
+        "saturation_ms": 0.0
+      },
+      {
+        "axis": 1,
+        "cycle_count": 4.5,
+        "damage_sum": {
+          "10/3": 2379.670675387739,
+          "3": 1086.4108184849192
+        },
+        "max_abs_dtau_Nm_s": 16316.379227660263,
+        "name": "joint_1",
+        "p99_abs_dtau_Nm_s": 43.401854214303555,
+        "peak_abs_tau_Nm": 16.316379227660263,
+        "rms_tau_Nm": 10.49043455592399,
+        "saturation_ms": 0.0
+      },
+      {
+        "axis": 2,
+        "cycle_count": 5.0,
+        "damage_sum": {
+          "10/3": 13.430513460267514,
+          "3": 9.665079727620451
+        },
+        "max_abs_dtau_Nm_s": 16317.141433770881,
+        "name": "joint_2",
+        "p99_abs_dtau_Nm_s": 19.196370067668305,
+        "peak_abs_tau_Nm": 16.31714143377088,
+        "rms_tau_Nm": 11.368990177363326,
+        "saturation_ms": 0.0
+      },
+      {
+        "axis": 3,
+        "cycle_count": 4.5,
+        "damage_sum": {
+          "10/3": 0.07359897595283602,
+          "3": 0.08920595115384772
+        },
+        "max_abs_dtau_Nm_s": 1466.0608913359029,
+        "name": "joint_3",
+        "p99_abs_dtau_Nm_s": 2.929031981447562,
+        "peak_abs_tau_Nm": 1.4660608913359028,
+        "rms_tau_Nm": 0.46296484803330695,
+        "saturation_ms": 0.0
+      },
+      {
+        "axis": 4,
+        "cycle_count": 3.5,
+        "damage_sum": {
+          "10/3": 1.9923056051217945e-07,
+          "3": 9.928589652845984e-07
+        },
+        "max_abs_dtau_Nm_s": 0.05875627357129179,
+        "name": "joint_4",
+        "p99_abs_dtau_Nm_s": 0.057985468540695535,
+        "peak_abs_tau_Nm": 0.010307837417573119,
+        "rms_tau_Nm": 0.00544879668269997,
+        "saturation_ms": 0.0
+      },
+      {
+        "axis": 5,
+        "cycle_count": 6.5,
+        "damage_sum": {
+          "10/3": 3.0121807483483297e-26,
+          "3": 1.0838601936771677e-23
+        },
+        "max_abs_dtau_Nm_s": 2.358793475213533e-07,
+        "name": "joint_5",
+        "p99_abs_dtau_Nm_s": 2.3092676704617853e-07,
+        "peak_abs_tau_Nm": 2.515521726944442e-08,
+        "rms_tau_Nm": 8.762571122981318e-09,
+        "saturation_ms": 0.0
+      }
+    ],
+    "machine": {
+      "cycle_count": 29.5,
+      "damage_sum": {
+        "10/3": 2398.635982203444,
+        "3": 1100.851659326958
+      },
+      "max_abs_dtau_Nm_s": 16317.141433770881,
+      "p99_abs_dtau_Nm_s": 37.59334648177648,
+      "peak_abs_tau_Nm": 16.31714143377088,
+      "rms_tau_Nm": 6.326020238011267,
+      "saturation_ms": 0.0
+    },
+    "source": "/home/alain/projects/roboguard/artifacts/stage3_ur5e/runs/tilted_wipe--nominal--raw/telemetry.csv"
+  },
+  "case": {
+    "enabled_frames": 3999,
+    "enabled_seconds": 3.9990000000000014,
+    "enabled_segments": 1,
+    "frames": 4000,
+    "joints": [
+      {
+        "D_rel": {
+          "10/3": 1.7344276568777048,
+          "3": 1.6365060937698888
+        },
+        "axis": 0,
+        "cycle_count": 201.0,
+        "damage_sum": {
+          "10/3": 9.472046225812845,
+          "3": 7.669574458651357
+        },
+        "max_abs_dtau_Nm_s": 43.68754043994261,
+        "name": "joint_0",
+        "p99_abs_dtau_Nm_s": 40.23663581243456,
+        "peak_abs_tau_Nm": 2.478272853676267,
+        "rms_tau_Nm": 0.9720403585100572,
+        "saturation_ms": 0.0
+      },
+      {
+        "D_rel": {
+          "10/3": 1.012962237813626,
+          "3": 1.022755689520287
+        },
+        "axis": 1,
+        "cycle_count": 140.0,
+        "damage_sum": {
+          "10/3": 2410.5165326002266,
+          "3": 1111.1328457618429
+        },
+        "max_abs_dtau_Nm_s": 8000.0,
+        "name": "joint_1",
+        "p99_abs_dtau_Nm_s": 66.199166379703,
+        "peak_abs_tau_Nm": 16.0,
+        "rms_tau_Nm": 10.483508312217577,
+        "saturation_ms": 0.0
+      },
+      {
+        "D_rel": {
+          "10/3": 13.02595515727533,
+          "3": 10.39722265123978
+        },
+        "axis": 2,
+        "cycle_count": 239.0,
+        "damage_sum": {
+          "10/3": 174.94526607262736,
+          "3": 100.48998587005376
+        },
+        "max_abs_dtau_Nm_s": 5000.0,
+        "name": "joint_2",
+        "p99_abs_dtau_Nm_s": 65.7288485318681,
+        "peak_abs_tau_Nm": 16.295371140841862,
+        "rms_tau_Nm": 11.38458488572456,
+        "saturation_ms": 0.0
+      },
+      {
+        "D_rel": {
+          "10/3": 1.851650352444722,
+          "3": 1.884564971559926
+        },
+        "axis": 3,
+        "cycle_count": 241.0,
+        "damage_sum": {
+          "10/3": 0.13627956976263944,
+          "3": 0.16811441079922718
+        },
+        "max_abs_dtau_Nm_s": 1300.0,
+        "name": "joint_3",
+        "p99_abs_dtau_Nm_s": 50.100975856203384,
+        "peak_abs_tau_Nm": 1.4073209372067428,
+        "rms_tau_Nm": 0.48818360089492,
+        "saturation_ms": 0.0
+      },
+      {
+        "D_rel": {
+          "10/3": 58467.114752744346,
+          "3": 18753.095025587387
+        },
+        "axis": 4,
+        "cycle_count": 221.0,
+        "damage_sum": {
+          "10/3": 0.011648436043719172,
+          "3": 0.01861917852298844
+        },
+        "max_abs_dtau_Nm_s": 13.848819244872912,
+        "name": "joint_4",
+        "p99_abs_dtau_Nm_s": 12.774047501431625,
+        "peak_abs_tau_Nm": 0.26154281034845395,
+        "rms_tau_Nm": 0.15997941790403788,
+        "saturation_ms": 0.0
+      },
+      {
+        "D_rel": {
+          "10/3": 2.503712894296904e+16,
+          "3": 572704130345692.8
+        },
+        "axis": 5,
+        "cycle_count": 218.0,
+        "damage_sum": {
+          "10/3": 7.541635779592611e-10,
+          "3": 6.207312096361964e-09
+        },
+        "max_abs_dtau_Nm_s": 0.08805426357268858,
+        "name": "joint_5",
+        "p99_abs_dtau_Nm_s": 0.08027013410274043,
+        "peak_abs_tau_Nm": 0.002290065592679927,
+        "rms_tau_Nm": 0.0009693556236799915,
+        "saturation_ms": 0.0
+      }
+    ],
+    "machine": {
+      "D_rel": {
+        "10/3": 1.0818989593082495,
+        "3": 1.1077597325253126
+      },
+      "cycle_count": 1260.0,
+      "damage_sum": {
+        "10/3": 2595.0817729052274,
+        "3": 1219.4791396860776
+      },
+      "max_abs_dtau_Nm_s": 8000.0,
+      "p99_abs_dtau_Nm_s": 52.24211459618319,
+      "peak_abs_tau_Nm": 16.295371140841862,
+      "rms_tau_Nm": 6.334054778117535,
+      "saturation_ms": 0.0
+    },
+    "source": "/home/alain/projects/roboguard/artifacts/stage3_ur5e/runs/tilted_wipe--dry--roboguard/telemetry.csv"
+  },
+  "metadata": {
+    "exponents": {
+      "10/3": 3.3333333333333335,
+      "3": 3.0
+    },
+    "formula": "sum(n*(range/2)^p)_case / sum(n*(range/2)^p)_baseline",
+    "history": "open segments split at disabled frames and sampling gaps",
+    "joint_order": [
+      "joint_0",
+      "joint_1",
+      "joint_2",
+      "joint_3",
+      "joint_4",
+      "joint_5"
+    ],
+    "machine_damage": "ratio of summed joint damage proxies, common axis order assumed",
+    "physical_scope": "同几何、同载荷路径、同材料假设下的相对关节力矩载荷谱指标。输入为关节侧输出指令力矩；结果不代表绝对应力（MPa）或绝对循环寿命。",
+    "rms": "dt-weighted mean square over enabled frames; equal joint weights",
+    "saturation": "abs(tau_safe) >= (1-1e-12)*tau_max; machine = any joint",
+    "shock": "absolute recorded dtau_dt; sample P99, linear interpolation, pooled axes",
+    "tau_max_Nm": [
+      100.0,
+      100.0,
+      80.0,
+      17.0,
+      17.0,
+      17.0
+    ],
+    "zero_baseline_or_empty_case": "undefined D_rel is JSON null"
+  }
+}

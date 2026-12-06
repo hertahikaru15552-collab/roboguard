@@ -1,0 +1,16 @@
+uint64 state_sequence
+float64 stamp
+uint8 fsm_state
+uint32 fault_flags
+uint32 latched_flags
+uint64 accepted_seq
+bool command_valid
+float64 plan_age_ms
+float64 solve_us
+bool drive_enable
+float64[12] tau_raw
+float64[12] dtau_dt
+bool received_plan
+uint64 received_seq
+float64 received_stamp
+float64[12] received_tau

@@ -1,0 +1,6 @@
+async/burst_replay frames=3600 offline_fsm_match=3600 physical_matches=3600 deterministic_tau_delta=0 delivery_diffs=0 observed_input_max_tau_error=0 age_error_ms=0 vx_rmse=0.0282 receiver_P99_ms=1.189
+async/delay_8 frames=3600 offline_fsm_match=3600 physical_matches=3600 deterministic_tau_delta=0 delivery_diffs=0 observed_input_max_tau_error=0 age_error_ms=0 vx_rmse=0.0268 receiver_P99_ms=1.211
+async/nominal frames=3600 offline_fsm_match=3600 physical_matches=3600 deterministic_tau_delta=0 delivery_diffs=0 observed_input_max_tau_error=0 age_error_ms=0 vx_rmse=0.0235 receiver_P99_ms=1.179
+ordered/burst_replay frames=3600 offline_fsm_match=3600 physical_matches=3600 deterministic_tau_delta=0 delivery_diffs=0 observed_input_max_tau_error=0 age_error_ms=0 vx_rmse=0.0282 receiver_P99_ms=1.339
+ordered/delay_8 frames=3600 offline_fsm_match=3600 physical_matches=3600 deterministic_tau_delta=0 delivery_diffs=0 observed_input_max_tau_error=0 age_error_ms=0 vx_rmse=0.0268 receiver_P99_ms=2.277
+ordered/nominal frames=3600 offline_fsm_match=3600 physical_matches=3600 deterministic_tau_delta=0 delivery_diffs=0 observed_input_max_tau_error=0 age_error_ms=0 vx_rmse=0.0235 receiver_P99_ms=4.375

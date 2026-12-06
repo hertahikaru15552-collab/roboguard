@@ -1,0 +1,75 @@
+{
+  "channel_units": {
+    "Fx": "N",
+    "Fy": "N",
+    "Fz": "N",
+    "Mx": "N·m",
+    "My": "N·m",
+    "Mz": "N·m",
+    "t": "s"
+  },
+  "contact_shock_time_s": 1.2630000000000001,
+  "coordinate_frame": "right-handed MuJoCo world XYZ; table force acting on UR5e probe",
+  "effective_sampling_rate_Hz": 1000.0000000000013,
+  "load_kind": "wrench",
+  "loads_csv_sha256": "0e89deab5b8aa5c2d13732fabd65e53326c67a38bcebb6283e5d55012c56837a",
+  "peak_by_absolute_value": {
+    "Fx": {
+      "absolute_value": 75.06027791078579,
+      "time_s": 1.2630000000000001,
+      "value": 75.06027791078579
+    },
+    "Fy": {
+      "absolute_value": 0.0,
+      "time_s": 1.213,
+      "value": 0.0
+    },
+    "Fz": {
+      "absolute_value": 1432.23542263457,
+      "time_s": 1.2630000000000001,
+      "value": 1432.23542263457
+    },
+    "Mx": {
+      "absolute_value": 9.873335393601864e-16,
+      "time_s": 1.2730000000000001,
+      "value": -9.873335393601864e-16
+    },
+    "My": {
+      "absolute_value": 6.683542608243442e-14,
+      "time_s": 1.2630000000000001,
+      "value": -6.683542608243442e-14
+    },
+    "Mz": {
+      "absolute_value": 5.174395820953253e-17,
+      "time_s": 1.2730000000000001,
+      "value": 5.174395820953253e-17
+    },
+    "force_norm_N": {
+      "absolute_value": 1434.2009451849033,
+      "time_s": 1.2630000000000001,
+      "value": 1434.2009451849033
+    },
+    "moment_norm_Nm": {
+      "absolute_value": 6.683542608243442e-14,
+      "time_s": 1.2630000000000001,
+      "value": 6.683542608243442e-14
+    }
+  },
+  "peak_contact_dF_N_s": 1434200.9451849032,
+  "reference_point": "moving attachment_site (probe sphere center); moments about this point",
+  "requested_window_s": [
+    1.213,
+    1.3130000000000002
+  ],
+  "sampled_window_s": [
+    1.213,
+    1.313
+  ],
+  "samples": 101,
+  "sampling_rate_Hz": 1000.0000000000013,
+  "selection": "largest norm of consecutive probe force differences / dt",
+  "time_basis": "original timestamps, no resampling",
+  "trial": "tilted_wipe--delay_60--raw",
+  "uniform_sampling": true,
+  "source": "artifacts/stage3_ur5e/runs/tilted_wipe--delay_60--raw/wrench.csv"
+}

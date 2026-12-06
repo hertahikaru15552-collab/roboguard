@@ -1,0 +1,1 @@
+/home/alain/projects/roboguard/artifacts/stage4_go2/ros/async/delay_8/record-rs_nk2de/topics

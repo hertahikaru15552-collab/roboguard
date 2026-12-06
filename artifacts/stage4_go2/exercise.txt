@@ -1,0 +1,2 @@
+17.5 {'velocity_rmse_m_s': 0.3258000711647597, 'first_damping_s': 1.2670000000000001, 'first_estop_s': 1.671, 'fall_s': 1.7690000000000001, 'peak_contact_dF_N_s': 198742.43326858713}
+25.0 {'velocity_rmse_m_s': 0.2488883151462242, 'first_damping_s': None, 'first_estop_s': 2.137, 'fall_s': 2.154, 'peak_contact_dF_N_s': 245925.06385351895}

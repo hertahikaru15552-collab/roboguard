@@ -1,0 +1,16 @@
+{
+  "task": "near_singular", "mode": "clamp_only", "seed": 3578648763,
+  "damping_frames": 0,
+  "degraded_frames": 0,
+  "disabled_frames": 1,
+  "estop_frames": 0,
+  "hard_limit_frames": 0,
+  "hardware_clip_frames": 0,
+  "minimum_sigma_m": 0.012975427714106581,
+  "peak_requested_speed_rad_s": 2.3968462360268705,
+  "peak_speed_rad_s": 2.702018424943291,
+  "score_start_s": 0,
+  "stale_rejections": 0,
+  "steps": 2000,
+  "tracking_rmse_mm": 2.8918502363453982
+}

@@ -1,0 +1,1 @@
+/home/alain/projects/roboguard/artifacts/stage4_go2/ros/async/nominal/record-v41lqas8/topics

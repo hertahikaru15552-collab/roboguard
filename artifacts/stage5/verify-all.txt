@@ -1,0 +1,22 @@
+Python 3.10.12
+Debug clean build: 0 warnings
+19: steps=10000 dof=32 new_calls=0 malloc_family_calls=0 eigen_malloc_allowed=0
+21: seed=314159 frames=2000 axis_values=7432 cases=500/500/500/500
+21: global_max_abs_error_Nm=3.42879516e-09 tolerance_Nm=1e-6
+100% tests passed, 0 tests failed out of 24
+Release clean build: 0 warnings
+19: steps=10000 dof=32 new_calls=0 malloc_family_calls=0 eigen_malloc_allowed=0
+21: seed=314159 frames=2000 axis_values=7432 cases=500/500/500/500
+21: global_max_abs_error_Nm=3.42879516e-09 tolerance_Nm=1e-6
+100% tests passed, 0 tests failed out of 24
+..............................................                           [100%]
+46 passed in 0.94s
+Finished <<< roboguard_go2_node [12.7s]
+Summary: 1 package finished [12.9s]
+ROS 2 Humble clean build: 0 warnings
+report: 174 trials, 6 waveforms, 7 FEA exports, 89 source hashes
+integrity: 174 complete rows, 18 traces with original peaks/FSM, 7 FEA checksums; finite JSON, identical offline snapshot, local assets OK
+JavaScript syntax: v24.20.0 OK
+browser file: 5 views, 6 waveforms, filters, mobile bounds; 0 console errors, 0 failed/external requests
+browser http: 5 views, 6 waveforms, filters, mobile bounds; 0 console errors, 0 failed/external requests
+Full logs: artifacts/stage5/

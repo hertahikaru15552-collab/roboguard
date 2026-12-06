@@ -1,0 +1,4 @@
+-- Found pybind11: /usr/include (found version "2.9.1")
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/alain/projects/roboguard/build-Release

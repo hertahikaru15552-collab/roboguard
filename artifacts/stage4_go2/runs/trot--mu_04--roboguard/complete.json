@@ -1,0 +1,13 @@
+{
+  "key": "ee40b375e9242eb65b7c17735a76bbde571899e5fe05231bdeea2aed85cb65fb",
+  "sha256": {
+    "FL_wrench.csv": "c5bcd429cad8e8c02206f146075ac5eb81d65b0dfbd45fc1df5d7b1618707870",
+    "FR_wrench.csv": "b253da60f49cb544c343f3db0a6372d62157c8f8c332a162108e34dd124f1de4",
+    "RL_wrench.csv": "86e077843e5c8ed3525bb69d733e549faa74b17f9b20fd08d51c41ae775f81d2",
+    "RR_wrench.csv": "ae94d3627c5f0be715f58686484d1f5c1a704266c93550c72053a3ebc088724a",
+    "applied.npy": "d165cf19bc7bb5225138c41d48b8d69aea1b047ecd46dd865c8e149955b24220",
+    "run.json": "e720aea6340a12307c5070a5380b87c37fe90ab2cd0edc9be2e56422d6597681",
+    "telemetry.csv": "efc62a688b07c853a9dfa8314a2dcfef2eee082ff48c886f78a896da1648825a",
+    "trial.json": "9d697af9819c84e4a984fa44f1a97e3e36079ebeed70582725cbc93cc8a5685e"
+  }
+}

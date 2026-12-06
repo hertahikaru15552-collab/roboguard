@@ -1,0 +1,14 @@
+Debug: 13 compile commands checked, build_warnings=0, CTest 23/23
+steps=10000 dof=32 new_calls=0 malloc_family_calls=0 eigen_malloc_allowed=0
+global_max_abs_error_Nm=3.42879516e-09 tolerance_Nm=1e-6
+Release: 13 compile commands checked, build_warnings=0, CTest 23/23
+steps=10000 dof=32 new_calls=0 malloc_family_calls=0 eigen_malloc_allowed=0
+global_max_abs_error_Nm=3.42879516e-09 tolerance_Nm=1e-6
+trials by task: {'tilted_wipe': 42, 'near_singular': 36}
+trials by mode: {'raw': 26, 'clamp_only': 26, 'roboguard': 26}
+native SDK: /home/alain/opt/mujoco-4.0.1/lib/libmujoco.so.4.0.1
+old model and mesh files with hashes: 21
+local links OK: docs/walkthrough/stage_3.md
+local links OK: adapters/ur5e_mujoco/README.md
+local links OK: docs/architecture.md
+local links OK: README.md

@@ -1,0 +1,71 @@
+{
+  "source": "telemetry/tests/fixtures/wrench.csv",
+  "load_kind": "wrench",
+  "coordinate_frame": "Synthetic right-handed flange frame; components applied to the flange",
+  "reference_point": "flange origin, moments about this point",
+  "channel_units": {
+    "t": "s",
+    "Fx": "N",
+    "Fy": "N",
+    "Fz": "N",
+    "Mx": "N·m",
+    "My": "N·m",
+    "Mz": "N·m"
+  },
+  "requested_window_s": [
+    0.1,
+    0.3
+  ],
+  "sampled_window_s": [
+    0.1,
+    0.3
+  ],
+  "samples": 3,
+  "sampling_rate_Hz": 10.0,
+  "effective_sampling_rate_Hz": 10.0,
+  "uniform_sampling": true,
+  "peak_by_absolute_value": {
+    "Fx": {
+      "time_s": 0.1,
+      "value": -3.0,
+      "absolute_value": 3.0
+    },
+    "Fy": {
+      "time_s": 0.1,
+      "value": 4.0,
+      "absolute_value": 4.0
+    },
+    "Fz": {
+      "time_s": 0.3,
+      "value": -1.0,
+      "absolute_value": 1.0
+    },
+    "Mx": {
+      "time_s": 0.1,
+      "value": 0.0,
+      "absolute_value": 0.0
+    },
+    "My": {
+      "time_s": 0.2,
+      "value": 4.0,
+      "absolute_value": 4.0
+    },
+    "Mz": {
+      "time_s": 0.1,
+      "value": -2.0,
+      "absolute_value": 2.0
+    },
+    "force_norm_N": {
+      "time_s": 0.1,
+      "value": 5.0,
+      "absolute_value": 5.0
+    },
+    "moment_norm_Nm": {
+      "time_s": 0.2,
+      "value": 4.0,
+      "absolute_value": 4.0
+    }
+  },
+  "time_basis": "original timestamps, no resampling",
+  "loads_csv_sha256": "321e332ee787867e1d89e2129ce488afb3b8188505fbaf4967ce43b548d4306c"
+}

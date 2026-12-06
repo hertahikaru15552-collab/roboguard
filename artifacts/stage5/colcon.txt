@@ -1,0 +1,297 @@
+Starting >>> roboguard_go2_node
+[  1%] Generating C code for ROS interfaces
+[  5%] Generating Rust code for ROS interfaces
+[  5%] Generating C++ code for ROS interfaces
+[  5%] Built target ament_cmake_python_copy_roboguard_go2_node
+running egg_info
+writing roboguard_go2_node.egg-info/PKG-INFO
+writing dependency_links to roboguard_go2_node.egg-info/dependency_links.txt
+writing top-level names to roboguard_go2_node.egg-info/top_level.txt
+reading manifest file 'roboguard_go2_node.egg-info/SOURCES.txt'
+writing manifest file 'roboguard_go2_node.egg-info/SOURCES.txt'
+[  5%] Built target ament_cmake_python_build_roboguard_go2_node_egg
+[  5%] Built target roboguard_go2_node__rs
+[  5%] Built target roboguard_go2_node__cpp
+[ 10%] Generating C++ introspection for ROS interfaces
+[ 10%] Generating C++ type support for eProsima Fast-RTPS
+[ 10%] Generating C++ type support dispatch for ROS interfaces
+[ 11%] Building C object CMakeFiles/roboguard_go2_node__rosidl_generator_c.dir/rosidl_generator_c/roboguard_go2_node/msg/detail/robot_state__functions.c.o
+[ 13%] Building C object CMakeFiles/roboguard_go2_node__rosidl_generator_c.dir/rosidl_generator_c/roboguard_go2_node/msg/detail/raw_plan__functions.c.o
+[ 15%] Building C object CMakeFiles/roboguard_go2_node__rosidl_generator_c.dir/rosidl_generator_c/roboguard_go2_node/msg/detail/protected_command__functions.c.o
+[ 16%] Building C object CMakeFiles/roboguard_go2_node__rosidl_generator_c.dir/rosidl_generator_c/roboguard_go2_node/msg/detail/telemetry__functions.c.o
+[ 18%] Building CXX object CMakeFiles/roboguard_go2_node__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/roboguard_go2_node/msg/robot_state__type_support.cpp.o
+[ 20%] Building CXX object CMakeFiles/roboguard_go2_node__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/roboguard_go2_node/msg/detail/robot_state__type_support.cpp.o
+[ 21%] Building CXX object CMakeFiles/roboguard_go2_node__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/roboguard_go2_node/msg/detail/dds_fastrtps/robot_state__type_support.cpp.o
+[ 23%] Linking C shared library libroboguard_go2_node__rosidl_generator_c.so
+[ 25%] Building CXX object CMakeFiles/roboguard_go2_node__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/roboguard_go2_node/msg/raw_plan__type_support.cpp.o
+[ 25%] Built target roboguard_go2_node__rosidl_generator_c
+[ 26%] Building CXX object CMakeFiles/roboguard_go2_node__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/roboguard_go2_node/msg/protected_command__type_support.cpp.o
+[ 28%] Building CXX object CMakeFiles/roboguard_go2_node__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/roboguard_go2_node/msg/detail/raw_plan__type_support.cpp.o
+[ 30%] Building CXX object CMakeFiles/roboguard_go2_node__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/roboguard_go2_node/msg/detail/dds_fastrtps/raw_plan__type_support.cpp.o
+[ 31%] Building CXX object CMakeFiles/roboguard_go2_node__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/roboguard_go2_node/msg/telemetry__type_support.cpp.o
+[ 33%] Building CXX object CMakeFiles/roboguard_go2_node__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/roboguard_go2_node/msg/detail/protected_command__type_support.cpp.o
+[ 35%] Linking CXX shared library libroboguard_go2_node__rosidl_typesupport_cpp.so
+[ 36%] Building CXX object CMakeFiles/roboguard_go2_node__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/roboguard_go2_node/msg/detail/telemetry__type_support.cpp.o
+[ 38%] Building CXX object CMakeFiles/roboguard_go2_node__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/roboguard_go2_node/msg/detail/dds_fastrtps/protected_command__type_support.cpp.o
+[ 40%] Generating C type support for eProsima Fast-RTPS
+[ 40%] Built target roboguard_go2_node__rosidl_typesupport_cpp
+[ 41%] Generating C introspection for ROS interfaces
+[ 43%] Linking CXX shared library libroboguard_go2_node__rosidl_typesupport_introspection_cpp.so
+[ 45%] Building CXX object CMakeFiles/roboguard_go2_node__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/roboguard_go2_node/msg/detail/dds_fastrtps/telemetry__type_support.cpp.o
+[ 46%] Building CXX object CMakeFiles/roboguard_go2_node__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/roboguard_go2_node/msg/detail/robot_state__type_support_c.cpp.o
+[ 46%] Built target roboguard_go2_node__rosidl_typesupport_introspection_cpp
+[ 48%] Generating C type support dispatch for ROS interfaces
+[ 50%] Building C object CMakeFiles/roboguard_go2_node__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/roboguard_go2_node/msg/detail/robot_state__type_support.c.o
+[ 51%] Building C object CMakeFiles/roboguard_go2_node__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/roboguard_go2_node/msg/detail/raw_plan__type_support.c.o
+[ 53%] Building C object CMakeFiles/roboguard_go2_node__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/roboguard_go2_node/msg/detail/protected_command__type_support.c.o
+[ 55%] Building C object CMakeFiles/roboguard_go2_node__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/roboguard_go2_node/msg/detail/telemetry__type_support.c.o
+[ 56%] Linking CXX shared library libroboguard_go2_node__rosidl_typesupport_fastrtps_cpp.so
+[ 58%] Linking C shared library libroboguard_go2_node__rosidl_typesupport_introspection_c.so
+[ 60%] Building CXX object CMakeFiles/roboguard_go2_node__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/roboguard_go2_node/msg/detail/raw_plan__type_support_c.cpp.o
+[ 61%] Building CXX object CMakeFiles/roboguard_go2_node__rosidl_typesupport_c.dir/rosidl_typesupport_c/roboguard_go2_node/msg/robot_state__type_support.cpp.o
+[ 61%] Built target roboguard_go2_node__rosidl_typesupport_introspection_c
+[ 63%] Building CXX object CMakeFiles/roboguard_go2_node__rosidl_typesupport_c.dir/rosidl_typesupport_c/roboguard_go2_node/msg/raw_plan__type_support.cpp.o
+[ 65%] Building CXX object CMakeFiles/roboguard_go2_node__rosidl_typesupport_c.dir/rosidl_typesupport_c/roboguard_go2_node/msg/protected_command__type_support.cpp.o
+[ 66%] Building CXX object CMakeFiles/roboguard_go2_node__rosidl_typesupport_c.dir/rosidl_typesupport_c/roboguard_go2_node/msg/telemetry__type_support.cpp.o
+[ 68%] Building CXX object CMakeFiles/guard_node.dir/src/node.cpp.o
+[ 68%] Built target roboguard_go2_node__rosidl_typesupport_fastrtps_cpp
+[ 70%] Linking CXX shared library libroboguard_go2_node__rosidl_typesupport_c.so
+[ 71%] Building CXX object CMakeFiles/sil_plant.dir/src/ros_plant.cpp.o
+[ 73%] Building CXX object CMakeFiles/roboguard_go2_node__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/roboguard_go2_node/msg/detail/protected_command__type_support_c.cpp.o
+[ 73%] Built target roboguard_go2_node__rosidl_typesupport_c
+[ 75%] Building CXX object CMakeFiles/roboguard_go2_node__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/roboguard_go2_node/msg/detail/telemetry__type_support_c.cpp.o
+[ 76%] Linking CXX shared library libroboguard_go2_node__rosidl_typesupport_fastrtps_c.so
+[ 76%] Built target roboguard_go2_node__rosidl_typesupport_fastrtps_c
+[ 76%] Built target roboguard_go2_node
+[ 78%] Generating Python code for ROS interfaces
+[ 78%] Built target roboguard_go2_node__py
+[ 81%] Building C object CMakeFiles/roboguard_go2_node__rosidl_generator_py.dir/rosidl_generator_py/roboguard_go2_node/msg/_raw_plan_s.c.o
+[ 81%] Building C object CMakeFiles/roboguard_go2_node__rosidl_generator_py.dir/rosidl_generator_py/roboguard_go2_node/msg/_robot_state_s.c.o
+[ 83%] Building C object CMakeFiles/roboguard_go2_node__rosidl_generator_py.dir/rosidl_generator_py/roboguard_go2_node/msg/_protected_command_s.c.o
+[ 85%] Building C object CMakeFiles/roboguard_go2_node__rosidl_generator_py.dir/rosidl_generator_py/roboguard_go2_node/msg/_telemetry_s.c.o
+[ 86%] Linking C shared library rosidl_generator_py/roboguard_go2_node/libroboguard_go2_node__rosidl_generator_py.so
+[ 86%] Built target roboguard_go2_node__rosidl_generator_py
+[ 90%] Building C object CMakeFiles/roboguard_go2_node__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/roboguard_go2_node/_roboguard_go2_node_s.ep.rosidl_typesupport_introspection_c.c.o
+[ 90%] Building C object CMakeFiles/roboguard_go2_node__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/roboguard_go2_node/_roboguard_go2_node_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[ 91%] Linking C shared library rosidl_generator_py/roboguard_go2_node/roboguard_go2_node_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[ 93%] Linking C shared library rosidl_generator_py/roboguard_go2_node/roboguard_go2_node_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[ 93%] Built target roboguard_go2_node__rosidl_typesupport_introspection_c__pyext
+[ 93%] Built target roboguard_go2_node__rosidl_typesupport_fastrtps_c__pyext
+[ 95%] Building C object CMakeFiles/roboguard_go2_node__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/roboguard_go2_node/_roboguard_go2_node_s.ep.rosidl_typesupport_c.c.o
+[ 96%] Linking C shared library rosidl_generator_py/roboguard_go2_node/roboguard_go2_node_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[ 96%] Built target roboguard_go2_node__rosidl_typesupport_c__pyext
+[ 98%] Linking CXX executable guard_node
+[ 98%] Built target guard_node
+[100%] Linking CXX executable sil_plant
+[100%] Built target sil_plant
+-- Install configuration: "Release"
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/ament_index/resource_index/rosidl_interfaces/roboguard_go2_node
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/telemetry.h
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/protected_command.h
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/protected_command__struct.h
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/raw_plan__functions.c
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/telemetry__struct.h
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/robot_state__struct.h
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/protected_command__functions.h
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/robot_state__functions.c
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/protected_command__functions.c
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/telemetry__functions.c
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/raw_plan__struct.h
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/raw_plan__type_support.h
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/protected_command__type_support.h
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/raw_plan__functions.h
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/robot_state__type_support.h
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/telemetry__type_support.h
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/telemetry__functions.h
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/robot_state__functions.h
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/rosidl_generator_c__visibility_control.h
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/robot_state.h
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/raw_plan.h
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/environment/library_path.sh
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/environment/library_path.dsv
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/lib/libroboguard_go2_node__rosidl_generator_c.so
+-- Set runtime path of "/home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/lib/libroboguard_go2_node__rosidl_generator_c.so" to ""
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/robot_state__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/protected_command__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/raw_plan__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/telemetry__rosidl_typesupport_fastrtps_c.h
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/lib/libroboguard_go2_node__rosidl_typesupport_fastrtps_c.so
+-- Set runtime path of "/home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/lib/libroboguard_go2_node__rosidl_typesupport_fastrtps_c.so" to ""
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/protected_command.hpp
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/raw_plan__traits.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/telemetry__builder.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/robot_state__type_support.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/protected_command__type_support.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/raw_plan__builder.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/telemetry__struct.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/telemetry__traits.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/protected_command__struct.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/robot_state__traits.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/telemetry__type_support.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/protected_command__builder.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/protected_command__traits.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/raw_plan__type_support.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/raw_plan__struct.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/robot_state__struct.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/robot_state__builder.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/robot_state.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/telemetry.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/raw_plan.hpp
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/telemetry__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/protected_command__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/robot_state__rosidl_typesupport_fastrtps_cpp.hpp
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/dds_fastrtps
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/raw_plan__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/lib/libroboguard_go2_node__rosidl_typesupport_fastrtps_cpp.so
+-- Set runtime path of "/home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/lib/libroboguard_go2_node__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/telemetry__type_support.c
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/telemetry__rosidl_typesupport_introspection_c.h
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/raw_plan__type_support.c
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/raw_plan__rosidl_typesupport_introspection_c.h
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/protected_command__rosidl_typesupport_introspection_c.h
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/robot_state__rosidl_typesupport_introspection_c.h
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/robot_state__type_support.c
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/protected_command__type_support.c
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/lib/libroboguard_go2_node__rosidl_typesupport_introspection_c.so
+-- Set runtime path of "/home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/lib/libroboguard_go2_node__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/lib/libroboguard_go2_node__rosidl_typesupport_c.so
+-- Set runtime path of "/home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/lib/libroboguard_go2_node__rosidl_typesupport_c.so" to ""
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/protected_command__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/robot_state__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/protected_command__type_support.cpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/telemetry__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/robot_state__type_support.cpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/raw_plan__type_support.cpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/telemetry__type_support.cpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/include/roboguard_go2_node/roboguard_go2_node/msg/detail/raw_plan__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/lib/libroboguard_go2_node__rosidl_typesupport_introspection_cpp.so
+-- Set runtime path of "/home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/lib/libroboguard_go2_node__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/lib/libroboguard_go2_node__rosidl_typesupport_cpp.so
+-- Set runtime path of "/home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/lib/libroboguard_go2_node__rosidl_typesupport_cpp.so" to ""
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/environment/pythonpath.sh
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/environment/pythonpath.dsv
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node-0.1.0-py3.10.egg-info
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node-0.1.0-py3.10.egg-info/dependency_links.txt
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node-0.1.0-py3.10.egg-info/SOURCES.txt
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node-0.1.0-py3.10.egg-info/top_level.txt
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node-0.1.0-py3.10.egg-info/PKG-INFO
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/roboguard_go2_node_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/__init__.py
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/libroboguard_go2_node__rosidl_generator_py.so
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/_roboguard_go2_node_s.ep.rosidl_typesupport_c.c
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/roboguard_go2_node_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/roboguard_go2_node_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/msg
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/msg/_robot_state_s.c
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/msg/_robot_state.py
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/msg/__init__.py
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/msg/_telemetry.py
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/msg/_protected_command.py
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/msg/_protected_command_s.c
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/msg/_raw_plan.py
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/msg/_raw_plan_s.c
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/msg/_telemetry_s.c
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/_roboguard_go2_node_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/_roboguard_go2_node_s.ep.rosidl_typesupport_introspection_c.c
+Listing '/home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node'...
+Listing '/home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/msg'...
+Compiling '/home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/msg/__init__.py'...
+Compiling '/home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/msg/_protected_command.py'...
+Compiling '/home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/msg/_raw_plan.py'...
+Compiling '/home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/msg/_robot_state.py'...
+Compiling '/home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/msg/_telemetry.py'...
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/roboguard_go2_node_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Set runtime path of "/home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/roboguard_go2_node_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/roboguard_go2_node_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Set runtime path of "/home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/roboguard_go2_node_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/roboguard_go2_node_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Set runtime path of "/home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/local/lib/python3.10/dist-packages/roboguard_go2_node/roboguard_go2_node_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/lib/libroboguard_go2_node__rosidl_generator_py.so
+-- Set runtime path of "/home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/lib/libroboguard_go2_node__rosidl_generator_py.so" to ""
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/rust
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/rust/Cargo.toml
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/rust/src
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/rust/src/msg.rs
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/rust/src/lib.rs
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/rust/src/msg
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/rust/src/msg/rmw.rs
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/rust/build.rs
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/msg/RobotState.idl
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/msg/RawPlan.idl
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/msg/ProtectedCommand.idl
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/msg/Telemetry.idl
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/msg/RobotState.msg
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/msg/RawPlan.msg
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/msg/ProtectedCommand.msg
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/msg/Telemetry.msg
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/lib/roboguard_go2_node/guard_node
+-- Set runtime path of "/home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/lib/roboguard_go2_node/guard_node" to ""
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/lib/roboguard_go2_node/sil_plant
+-- Set runtime path of "/home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/lib/roboguard_go2_node/sil_plant" to "/home/alain/opt/mujoco-4.0.1/lib"
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/config/go2_guardrail.yaml
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/ament_index/resource_index/package_run_dependencies/roboguard_go2_node
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/ament_index/resource_index/parent_prefix_path/roboguard_go2_node
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/environment/ament_prefix_path.sh
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/environment/path.sh
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/environment/path.dsv
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/local_setup.bash
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/local_setup.sh
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/local_setup.zsh
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/local_setup.dsv
+-- Installing: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/package.dsv
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/ament_index/resource_index/packages/roboguard_go2_node
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/export_roboguard_go2_node__rosidl_generator_cExport.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/export_roboguard_go2_node__rosidl_generator_cExport-release.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/export_roboguard_go2_node__rosidl_typesupport_fastrtps_cExport.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/export_roboguard_go2_node__rosidl_typesupport_fastrtps_cExport-release.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/export_roboguard_go2_node__rosidl_generator_cppExport.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/export_roboguard_go2_node__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/export_roboguard_go2_node__rosidl_typesupport_fastrtps_cppExport-release.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/roboguard_go2_node__rosidl_typesupport_introspection_cExport.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/roboguard_go2_node__rosidl_typesupport_introspection_cExport-release.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/roboguard_go2_node__rosidl_typesupport_cExport.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/roboguard_go2_node__rosidl_typesupport_cExport-release.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/roboguard_go2_node__rosidl_typesupport_introspection_cppExport.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/roboguard_go2_node__rosidl_typesupport_introspection_cppExport-release.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/roboguard_go2_node__rosidl_typesupport_cppExport.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/roboguard_go2_node__rosidl_typesupport_cppExport-release.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/export_roboguard_go2_node__rosidl_generator_pyExport.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/export_roboguard_go2_node__rosidl_generator_pyExport-release.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/rosidl_cmake-extras.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/ament_cmake_export_libraries-extras.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/ament_cmake_export_targets-extras.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/rosidl_cmake_aggregate_target-extras.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/roboguard_go2_nodeConfig.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/cmake/roboguard_go2_nodeConfig-version.cmake
+-- Up-to-date: /home/alain/projects/roboguard/build-stage5/ros/install/roboguard_go2_node/share/roboguard_go2_node/package.xml
+Finished <<< roboguard_go2_node [12.7s]
+
+Summary: 1 package finished [12.9s]

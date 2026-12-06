@@ -1,0 +1,72 @@
+{
+  "channel_units": {
+    "Fx": "N",
+    "Fy": "N",
+    "Fz": "N",
+    "Mx": "N·m",
+    "My": "N·m",
+    "Mz": "N·m",
+    "t": "s"
+  },
+  "coordinate_frame": "right-handed MuJoCo world XYZ; floor acting on foot",
+  "effective_sampling_rate_Hz": 999.9999999999991,
+  "load_kind": "wrench",
+  "loads_csv_sha256": "703158dce36e65959e6f5b15ccd4754cf58282cc857ebe136855078596b48ad0",
+  "peak_by_absolute_value": {
+    "Fx": {
+      "absolute_value": 344.5955998825132,
+      "time_s": 1.889,
+      "value": 344.5955998825132
+    },
+    "Fy": {
+      "absolute_value": 199.10580665687635,
+      "time_s": 1.8920000000000001,
+      "value": -199.10580665687635
+    },
+    "Fz": {
+      "absolute_value": 980.8990491339468,
+      "time_s": 1.889,
+      "value": 980.8990491339468
+    },
+    "Mx": {
+      "absolute_value": 3.9313385049042004,
+      "time_s": 1.889,
+      "value": -3.9313385049042004
+    },
+    "My": {
+      "absolute_value": 7.220698034343961,
+      "time_s": 1.889,
+      "value": -7.220698034343961
+    },
+    "Mz": {
+      "absolute_value": 0.0,
+      "time_s": 1.839,
+      "value": 0.0
+    },
+    "force_norm_N": {
+      "absolute_value": 1056.460607749566,
+      "time_s": 1.889,
+      "value": 1056.460607749566
+    },
+    "moment_norm_Nm": {
+      "absolute_value": 8.221551103248165,
+      "time_s": 1.889,
+      "value": 8.221551103248165
+    }
+  },
+  "reference_point": "moving center of RR spherical foot geom",
+  "requested_window_s": [
+    1.839,
+    1.9390000000010001
+  ],
+  "sampled_window_s": [
+    1.839,
+    1.939
+  ],
+  "samples": 101,
+  "sampling_rate_Hz": 999.9999999999991,
+  "source": "/home/alain/projects/roboguard/artifacts/stage4_go2/runs/trot--extreme--raw/RR_wrench.csv",
+  "time_basis": "original timestamps, no resampling",
+  "trial": "trot--extreme--raw",
+  "uniform_sampling": true
+}

@@ -1,0 +1,16 @@
+{
+  "task": "near_singular", "mode": "roboguard", "seed": 3335165740,
+  "damping_frames": 1260,
+  "degraded_frames": 30,
+  "disabled_frames": 1,
+  "estop_frames": 0,
+  "hard_limit_frames": 0,
+  "hardware_clip_frames": 0,
+  "minimum_sigma_m": 1.1318519821718181e-05,
+  "peak_requested_speed_rad_s": 56.232442033392289,
+  "peak_speed_rad_s": 394.22315420496619,
+  "score_start_s": 0,
+  "stale_rejections": 0,
+  "steps": 2000,
+  "tracking_rmse_mm": 669.30214668747817
+}

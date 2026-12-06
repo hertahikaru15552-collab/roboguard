@@ -1,0 +1,1 @@
+/home/alain/projects/roboguard/artifacts/stage4_go2/ros/async/burst_replay/record-affxvoho/topics

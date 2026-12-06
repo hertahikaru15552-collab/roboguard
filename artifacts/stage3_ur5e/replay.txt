@@ -1,0 +1,2 @@
+native_replays=78 identical_state_and_command_frames=240000 identical_wrench_files=42 excluded_column=solve_us
+FEA exact source rows=101 all 6 channels and timestamps verified sha256=0e89deab5b8aa5c2d13732fabd65e53326c67a38bcebb6283e5d55012c56837a

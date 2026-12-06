@@ -1,0 +1,270 @@
+{
+  "baseline": {
+    "enabled_frames": 1999,
+    "enabled_seconds": 1.9990000000000008,
+    "enabled_segments": 1,
+    "frames": 2000,
+    "joints": [
+      {
+        "axis": 0,
+        "cycle_count": 3.5,
+        "damage_sum": {
+          "10/3": 3.8162478191981393,
+          "3": 3.5289927483308845
+        },
+        "max_abs_dtau_Nm_s": 18.452518261068306,
+        "name": "joint_0",
+        "p99_abs_dtau_Nm_s": 15.789349294051041,
+        "peak_abs_tau_Nm": 1.5462187604536979,
+        "rms_tau_Nm": 0.917284855714687,
+        "saturation_ms": 0.0
+      },
+      {
+        "axis": 1,
+        "cycle_count": 5.0,
+        "damage_sum": {
+          "10/3": 8.454161490392583,
+          "3": 7.215144805927201
+        },
+        "max_abs_dtau_Nm_s": 38793.68864265729,
+        "name": "joint_1",
+        "p99_abs_dtau_Nm_s": 33.65186073194303,
+        "peak_abs_tau_Nm": 38.79368864265729,
+        "rms_tau_Nm": 36.58539316098951,
+        "saturation_ms": 0.0
+      },
+      {
+        "axis": 2,
+        "cycle_count": 4.0,
+        "damage_sum": {
+          "10/3": 0.2482710959793667,
+          "3": 0.2902237064391555
+        },
+        "max_abs_dtau_Nm_s": 16836.713829694356,
+        "name": "joint_2",
+        "p99_abs_dtau_Nm_s": 14.769801391113665,
+        "peak_abs_tau_Nm": 16.836713829694357,
+        "rms_tau_Nm": 15.828715650569157,
+        "saturation_ms": 0.0
+      },
+      {
+        "axis": 3,
+        "cycle_count": 1.5,
+        "damage_sum": {
+          "10/3": 0.00566787460024606,
+          "3": 0.009452413046776974
+        },
+        "max_abs_dtau_Nm_s": 1522.8498849354175,
+        "name": "joint_3",
+        "p99_abs_dtau_Nm_s": 2.135953170281984,
+        "peak_abs_tau_Nm": 1.5228498849354175,
+        "rms_tau_Nm": 1.3073798980526672,
+        "saturation_ms": 0.0
+      },
+      {
+        "axis": 4,
+        "cycle_count": 1.5,
+        "damage_sum": {
+          "10/3": 6.383960421838562e-06,
+          "3": 2.098565387370369e-05
+        },
+        "max_abs_dtau_Nm_s": 203.17571501163684,
+        "name": "joint_4",
+        "p99_abs_dtau_Nm_s": 0.24458297977619145,
+        "peak_abs_tau_Nm": 0.20317571501163684,
+        "rms_tau_Nm": 0.17519495480342873,
+        "saturation_ms": 0.0
+      },
+      {
+        "axis": 5,
+        "cycle_count": 4.5,
+        "damage_sum": {
+          "10/3": 4.427869744132126e-23,
+          "3": 8.101071076231097e-21
+        },
+        "max_abs_dtau_Nm_s": 1.7950888602175433e-06,
+        "name": "joint_5",
+        "p99_abs_dtau_Nm_s": 1.7826092287728215e-06,
+        "peak_abs_tau_Nm": 2.170582838407543e-07,
+        "rms_tau_Nm": 9.143901071077974e-08,
+        "saturation_ms": 0.0
+      }
+    ],
+    "machine": {
+      "cycle_count": 20.0,
+      "damage_sum": {
+        "10/3": 12.524354664130756,
+        "3": 11.043834659397891
+      },
+      "max_abs_dtau_Nm_s": 38793.68864265729,
+      "p99_abs_dtau_Nm_s": 16.15156055248121,
+      "peak_abs_tau_Nm": 38.79368864265729,
+      "rms_tau_Nm": 16.28711443067441,
+      "saturation_ms": 0.0
+    },
+    "source": "/home/alain/projects/roboguard/artifacts/stage3_ur5e/runs/near_singular--nominal--raw/applied.npy"
+  },
+  "case": {
+    "enabled_frames": 1999,
+    "enabled_seconds": 1.9990000000000008,
+    "enabled_segments": 1,
+    "frames": 2000,
+    "joints": [
+      {
+        "D_rel": {
+          "10/3": 1.0185456826578299,
+          "3": 1.0193447642660463
+        },
+        "axis": 0,
+        "cycle_count": 3.5,
+        "damage_sum": {
+          "10/3": 3.887022740196623,
+          "3": 3.5972602811439325
+        },
+        "max_abs_dtau_Nm_s": 19.028750492893124,
+        "name": "joint_0",
+        "p99_abs_dtau_Nm_s": 16.46610632032593,
+        "peak_abs_tau_Nm": 1.5495439649280989,
+        "rms_tau_Nm": 0.9194083517218162,
+        "saturation_ms": 0.0
+      },
+      {
+        "D_rel": {
+          "10/3": 1.0164043735163877,
+          "3": 1.0152081773903032
+        },
+        "axis": 1,
+        "cycle_count": 5.0,
+        "damage_sum": {
+          "10/3": 8.592846713248843,
+          "3": 7.3248740080324675
+        },
+        "max_abs_dtau_Nm_s": 38793.68864265729,
+        "name": "joint_1",
+        "p99_abs_dtau_Nm_s": 33.65186073194303,
+        "peak_abs_tau_Nm": 38.79368864265729,
+        "rms_tau_Nm": 36.58557357535331,
+        "saturation_ms": 0.0
+      },
+      {
+        "D_rel": {
+          "10/3": 1.0033567374175507,
+          "3": 1.0036083845431683
+        },
+        "axis": 2,
+        "cycle_count": 4.0,
+        "damage_sum": {
+          "10/3": 0.24910447685693696,
+          "3": 0.29127094517553154
+        },
+        "max_abs_dtau_Nm_s": 16836.713829694356,
+        "name": "joint_2",
+        "p99_abs_dtau_Nm_s": 14.769801391113665,
+        "peak_abs_tau_Nm": 16.836713829694357,
+        "rms_tau_Nm": 15.828759775285738,
+        "saturation_ms": 0.0
+      },
+      {
+        "D_rel": {
+          "10/3": 1.0024803180064523,
+          "3": 1.002246599482284
+        },
+        "axis": 3,
+        "cycle_count": 1.5,
+        "damage_sum": {
+          "10/3": 0.005681932731675364,
+          "3": 0.009473648833034198
+        },
+        "max_abs_dtau_Nm_s": 1522.8498849354175,
+        "name": "joint_3",
+        "p99_abs_dtau_Nm_s": 2.135953170281984,
+        "peak_abs_tau_Nm": 1.5228498849354175,
+        "rms_tau_Nm": 1.307373176993643,
+        "saturation_ms": 0.0
+      },
+      {
+        "D_rel": {
+          "10/3": 0.9974742288027312,
+          "3": 0.9977203662257166
+        },
+        "axis": 4,
+        "cycle_count": 1.5,
+        "damage_sum": {
+          "10/3": 6.367835998480578e-06,
+          "3": 2.0937814268357774e-05
+        },
+        "max_abs_dtau_Nm_s": 203.17571501163684,
+        "name": "joint_4",
+        "p99_abs_dtau_Nm_s": 0.24458297977619145,
+        "peak_abs_tau_Nm": 0.20317571501163684,
+        "rms_tau_Nm": 0.17519405926433887,
+        "saturation_ms": 0.0
+      },
+      {
+        "D_rel": {
+          "10/3": 1.036185220187529,
+          "3": 1.032628699322764
+        },
+        "axis": 5,
+        "cycle_count": 4.5,
+        "damage_sum": {
+          "10/3": 4.5880931857852443e-23,
+          "3": 8.36539848856978e-21
+        },
+        "max_abs_dtau_Nm_s": 2.211798838102231e-06,
+        "name": "joint_5",
+        "p99_abs_dtau_Nm_s": 1.833097648025212e-06,
+        "peak_abs_tau_Nm": 2.187918770880622e-07,
+        "rms_tau_Nm": 9.187109729798068e-08,
+        "saturation_ms": 0.0
+      }
+    ],
+    "machine": {
+      "D_rel": {
+        "10/3": 1.0167918884748317,
+        "3": 1.016214038612844
+      },
+      "cycle_count": 20.0,
+      "damage_sum": {
+        "10/3": 12.734662230870079,
+        "3": 11.222899820999233
+      },
+      "max_abs_dtau_Nm_s": 38793.68864265729,
+      "p99_abs_dtau_Nm_s": 16.50258674278582,
+      "peak_abs_tau_Nm": 38.79368864265729,
+      "rms_tau_Nm": 16.28720898517624,
+      "saturation_ms": 0.0
+    },
+    "source": "/home/alain/projects/roboguard/artifacts/stage3_ur5e/runs/near_singular--delay_4--clamp_only/applied.npy"
+  },
+  "metadata": {
+    "exponents": {
+      "10/3": 3.3333333333333335,
+      "3": 3.0
+    },
+    "formula": "sum(n*(range/2)^p)_case / sum(n*(range/2)^p)_baseline",
+    "history": "open segments split at disabled frames and sampling gaps",
+    "joint_order": [
+      "joint_0",
+      "joint_1",
+      "joint_2",
+      "joint_3",
+      "joint_4",
+      "joint_5"
+    ],
+    "machine_damage": "ratio of summed joint damage proxies, common axis order assumed",
+    "physical_scope": "MuJoCo qfrc_actuator after common plant force clipping, enabled frames. Joint-side relative load spectrum only; no absolute stress or lifetime.",
+    "rms": "dt-weighted mean square over enabled frames; equal joint weights",
+    "saturation": "abs(tau_safe) >= (1-1e-12)*tau_max; machine = any joint",
+    "shock": "absolute recorded dtau_dt; sample P99, linear interpolation, pooled axes",
+    "tau_max_Nm": [
+      150.0,
+      150.0,
+      150.0,
+      28.0,
+      28.0,
+      28.0
+    ],
+    "zero_baseline_or_empty_case": "undefined D_rel is JSON null"
+  }
+}

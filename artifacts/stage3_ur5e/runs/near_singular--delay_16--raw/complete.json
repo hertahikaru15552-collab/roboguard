@@ -1,0 +1,9 @@
+{
+  "key": "e17aaf64b9ed572b92d1e2d5db44530d3e9d62098aecc5b88175e15d27dc40db",
+  "sha256": {
+    "applied.npy": "8e705a8e3725ddfd4ed232d7f701e9047b6c194cd3640f4e23d703c644db180c",
+    "run.json": "44246f2e6be68f2c131b6319dfe6a241ae4cf643121a62107994f6c3998c1bc0",
+    "telemetry.csv": "39b79ce2d4bcbcf4b198ac0f8447abe2f9682b82a2d9d59d7532f20af5215bc0",
+    "trial.json": "364792c147fe78a7e0aaaee1caa2bf18354d91d5feedf48756ed83de9fc92b51"
+  }
+}

@@ -1,0 +1,13 @@
+Debug: compile_commands=16 warnings=0 CTest=24/24
+steps=10000 dof=32 new_calls=0 malloc_family_calls=0 eigen_malloc_allowed=0
+global_max_abs_error_Nm=3.42879516e-09 tolerance_Nm=1e-6
+Release: compile_commands=16 warnings=0 CTest=24/24
+steps=10000 dof=32 new_calls=0 malloc_family_calls=0 eigen_malloc_allowed=0
+global_max_abs_error_Nm=3.42879516e-09 tolerance_Nm=1e-6
+ur5e_trial: libroboguard.a sha256=22272531fa7ddb76e3c0a45439e410f6d171941aed2c03488fc78d1680b9b4b8
+go2_trial: libroboguard.a sha256=22272531fa7ddb76e3c0a45439e410f6d171941aed2c03488fc78d1680b9b4b8
+guard_node: libroboguard.a sha256=22272531fa7ddb76e3c0a45439e410f6d171941aed2c03488fc78d1680b9b4b8
+colcon: warnings=0 stderr_bytes=0
+matrix: {'raw': 32, 'clamp_only': 32, 'roboguard': 32} labels: {'PASS': 66, 'DEGRADED_SAFE': 12, 'FALL': 14, 'TRACKING_LOSS': 4}
+native SDK: /home/alain/opt/mujoco-4.0.1/lib/libmujoco.so.4.0.1 read-only model assets: 18
+core/include and core/src: zero Go2/UR5e/Unitree name matches

@@ -1,0 +1,15 @@
+find_package(yaml-cpp CONFIG REQUIRED)
+find_path(GO2_MJ_INCLUDE mujoco/mujoco.h PATHS "${MUJOCO_ROOT}/include" REQUIRED NO_DEFAULT_PATH)
+find_library(GO2_MJ_LIBRARY mujoco PATHS "${MUJOCO_ROOT}/lib" REQUIRED NO_DEFAULT_PATH)
+add_library(go2_sim STATIC "${CMAKE_CURRENT_LIST_DIR}/src/plant.cpp" "${CMAKE_CURRENT_LIST_DIR}/src/trial.cpp")
+target_include_directories(go2_sim PUBLIC "${CMAKE_CURRENT_LIST_DIR}/include" "${CMAKE_CURRENT_LIST_DIR}/../common")
+target_include_directories(go2_sim SYSTEM PUBLIC "${GO2_MJ_INCLUDE}")
+target_link_libraries(go2_sim PUBLIC roboguard_core "${GO2_MJ_LIBRARY}" yaml-cpp)
+add_executable(go2_trial "${CMAKE_CURRENT_LIST_DIR}/src/main.cpp")
+target_link_libraries(go2_trial PRIVATE go2_sim)
+if(BUILD_TESTING AND ROBOGUARD_BUILD_PYTHON)
+    add_test(NAME Python.Stage4Go2 COMMAND "${CMAKE_COMMAND}" -E env
+        "GO2_TRIAL=$<TARGET_FILE:go2_trial>" "PYTHONPATH=$<TARGET_FILE_DIR:roboguard_py>"
+        "${Python_EXECUTABLE}" -m pytest -q -p no:cacheprovider adapters/go2_ros2/tests)
+    set_tests_properties(Python.Stage4Go2 PROPERTIES WORKING_DIRECTORY "${PROJECT_SOURCE_DIR}")
+endif()

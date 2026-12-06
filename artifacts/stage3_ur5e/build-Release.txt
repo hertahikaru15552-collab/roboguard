@@ -1,0 +1,25 @@
+[  5%] Building CXX object CMakeFiles/roboguard_core.dir/core/src/types.cpp.o
+[ 10%] Building CXX object CMakeFiles/roboguard_core.dir/core/src/fsm.cpp.o
+[ 15%] Building CXX object CMakeFiles/roboguard_core.dir/core/src/watchdog.cpp.o
+[ 21%] Building CXX object CMakeFiles/roboguard_core.dir/core/src/safety_filter.cpp.o
+[ 26%] Building CXX object CMakeFiles/roboguard_core.dir/core/src/guardrail_pipeline.cpp.o
+[ 31%] Linking CXX static library libroboguard.a
+[ 31%] Built target roboguard_core
+[ 42%] Building CXX object CMakeFiles/allocation_test.dir/core/tests/allocation_test.cpp.o
+[ 42%] Building CXX object CMakeFiles/roboguard_py.dir/bindings/python/module.cpp.o
+[ 47%] Building CXX object CMakeFiles/roboguard_bench.dir/core/bench/bench.cpp.o
+[ 52%] Building CXX object CMakeFiles/roboguard_smoke.dir/core/tests/smoke.cpp.o
+[ 57%] Linking CXX executable roboguard_bench
+[ 57%] Built target roboguard_bench
+[ 63%] Building CXX object adapters/ur5e_mujoco/CMakeFiles/ur5e_trial.dir/main.cpp.o
+[ 68%] Building CXX object CMakeFiles/roboguard_smoke.dir/core/tests/guardrail_test.cpp.o
+[ 73%] Linking CXX executable allocation_test
+[ 73%] Built target allocation_test
+[ 78%] Building CXX object adapters/ur5e_mujoco/CMakeFiles/ur5e_trial.dir/scene.cpp.o
+[ 84%] Building CXX object adapters/ur5e_mujoco/CMakeFiles/ur5e_trial.dir/controller.cpp.o
+[ 89%] Linking CXX executable roboguard_smoke
+[ 89%] Built target roboguard_smoke
+[ 94%] Linking CXX shared module roboguard_py.cpython-310-x86_64-linux-gnu.so
+[ 94%] Built target roboguard_py
+[100%] Linking CXX executable ur5e_trial
+[100%] Built target ur5e_trial

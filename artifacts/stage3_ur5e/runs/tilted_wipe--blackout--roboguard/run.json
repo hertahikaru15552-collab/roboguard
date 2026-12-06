@@ -1,0 +1,18 @@
+{
+  "task": "tilted_wipe", "mode": "roboguard", "seed": 1230514390,
+  "contact_rate": 0.315,
+  "contact_shock_time_s": 1.1870000000000001,
+  "damping_frames": 385,
+  "degraded_frames": 30,
+  "disabled_frames": 2876,
+  "estop_frames": 2875,
+  "force_rmse_N": 9.4322030849734553,
+  "hard_limit_frames": 236,
+  "hardware_clip_frames": 0,
+  "peak_contact_dF_N_s": 33824.593070216542,
+  "peak_speed_rad_s": 694.37213006679212,
+  "score_start_s": 1,
+  "stale_rejections": 0,
+  "steps": 4000,
+  "tracking_rmse_mm": 127.33760805699501
+}

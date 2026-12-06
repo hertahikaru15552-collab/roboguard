@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102c2d"><link rel="icon" href="mark.svg">
+<title>RoboGuard · 运动控制诊断</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="snapshot.js"></script><script defer src="ui.js"></script>
+<script defer src="charts.js"></script><script defer src="views.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至主视图</a>
+<aside class="sidebar">
+  <a class="brand" href="#overview"><img src="mark.svg" alt=""><span>RoboGuard</span></a>
+  <div class="product">运动控制诊断工作台</div>
+  <nav aria-label="诊断视图" id="nav"></nav>
+  <footer><a href="data.json" download>↓　下载数据快照</a><small>C++20　/　MuJoCo　/　ROS 2</small></footer>
+</aside>
+<div class="workspace">
+<header class="top"><span class="crumb">工作区 <i>/</i> <strong id="current">总览</strong></span>
+<div class="top-actions"><span class="online"><b></b> 本地快照</span><button id="source-open">数据来源 ↗</button></div></header>
+<main id="main" tabindex="-1"></main>
+</div>
+<dialog id="sources"><form method="dialog"><h2>数据来源</h2><button aria-label="关闭">关闭 ×</button></form><p>仓库相对路径与生成报告时计算的 SHA-256</p><div id="source-list"></div></dialog>
+<noscript>交互视图需要启用 JavaScript。原始聚合结果可通过“下载数据快照”读取。</noscript>
+</body></html>

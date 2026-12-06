@@ -1,0 +1,20 @@
+[ 13%] Building CXX object CMakeFiles/roboguard_core.dir/core/src/types.cpp.o
+[ 13%] Building CXX object CMakeFiles/roboguard_core.dir/core/src/fsm.cpp.o
+[ 20%] Building CXX object CMakeFiles/roboguard_core.dir/core/src/watchdog.cpp.o
+[ 26%] Building CXX object CMakeFiles/roboguard_core.dir/core/src/safety_filter.cpp.o
+[ 33%] Building CXX object CMakeFiles/roboguard_core.dir/core/src/guardrail_pipeline.cpp.o
+[ 40%] Linking CXX static library libroboguard.a
+[ 40%] Built target roboguard_core
+[ 46%] Building CXX object CMakeFiles/roboguard_py.dir/bindings/python/module.cpp.o
+[ 53%] Building CXX object CMakeFiles/roboguard_bench.dir/core/bench/bench.cpp.o
+[ 60%] Building CXX object CMakeFiles/roboguard_smoke.dir/core/tests/smoke.cpp.o
+[ 66%] Linking CXX executable roboguard_bench
+[ 66%] Built target roboguard_bench
+[ 73%] Building CXX object CMakeFiles/allocation_test.dir/core/tests/allocation_test.cpp.o
+[ 80%] Building CXX object CMakeFiles/roboguard_smoke.dir/core/tests/guardrail_test.cpp.o
+[ 86%] Linking CXX executable allocation_test
+[ 86%] Built target allocation_test
+[ 93%] Linking CXX executable roboguard_smoke
+[ 93%] Built target roboguard_smoke
+[100%] Linking CXX shared module roboguard_py.cpython-310-x86_64-linux-gnu.so
+[100%] Built target roboguard_py

@@ -1,0 +1,8 @@
+  "contact_rate": 1,
+  "degraded_frames": 3741,
+  "force_rmse_N": 1.803921700050809,
+  "tracking_rmse_mm": 1.2216592245081084
+  "contact_rate": 1,
+  "degraded_frames": 3741,
+  "force_rmse_N": 0.95986656189915232,
+  "tracking_rmse_mm": 15.766933310959914

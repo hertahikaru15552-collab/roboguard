@@ -1,0 +1,32 @@
+[  8%] Building CXX object CMakeFiles/roboguard_core.dir/core/src/types.cpp.o
+[  8%] Building CXX object CMakeFiles/roboguard_core.dir/core/src/watchdog.cpp.o
+[ 12%] Building CXX object CMakeFiles/roboguard_core.dir/core/src/fsm.cpp.o
+[ 16%] Building CXX object CMakeFiles/roboguard_core.dir/core/src/safety_filter.cpp.o
+[ 20%] Building CXX object CMakeFiles/roboguard_core.dir/core/src/guardrail_pipeline.cpp.o
+[ 25%] Linking CXX static library libroboguard.a
+[ 25%] Built target roboguard_core
+[ 37%] Building CXX object CMakeFiles/roboguard_bench.dir/core/bench/bench.cpp.o
+[ 37%] Building CXX object CMakeFiles/roboguard_smoke.dir/core/tests/smoke.cpp.o
+[ 37%] Building CXX object CMakeFiles/roboguard_py.dir/bindings/python/module.cpp.o
+[ 41%] Linking CXX executable roboguard_bench
+[ 41%] Built target roboguard_bench
+[ 45%] Building CXX object CMakeFiles/allocation_test.dir/core/tests/allocation_test.cpp.o
+[ 50%] Building CXX object CMakeFiles/roboguard_smoke.dir/core/tests/guardrail_test.cpp.o
+[ 54%] Linking CXX executable allocation_test
+[ 54%] Built target allocation_test
+[ 58%] Building CXX object CMakeFiles/go2_sim.dir/adapters/go2_ros2/src/plant.cpp.o
+[ 62%] Linking CXX executable roboguard_smoke
+[ 62%] Built target roboguard_smoke
+[ 66%] Building CXX object adapters/ur5e_mujoco/CMakeFiles/ur5e_trial.dir/main.cpp.o
+[ 70%] Linking CXX shared module roboguard_py.cpython-310-x86_64-linux-gnu.so
+[ 70%] Built target roboguard_py
+[ 75%] Building CXX object adapters/ur5e_mujoco/CMakeFiles/ur5e_trial.dir/scene.cpp.o
+[ 79%] Building CXX object adapters/ur5e_mujoco/CMakeFiles/ur5e_trial.dir/controller.cpp.o
+[ 83%] Building CXX object CMakeFiles/go2_sim.dir/adapters/go2_ros2/src/trial.cpp.o
+[ 87%] Linking CXX static library libgo2_sim.a
+[ 87%] Built target go2_sim
+[ 91%] Building CXX object CMakeFiles/go2_trial.dir/adapters/go2_ros2/src/main.cpp.o
+[ 95%] Linking CXX executable go2_trial
+[ 95%] Built target go2_trial
+[100%] Linking CXX executable ur5e_trial
+[100%] Built target ur5e_trial

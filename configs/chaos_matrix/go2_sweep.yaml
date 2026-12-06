@@ -1,0 +1,41 @@
+seed: 762405
+guardrail: ../go2_guardrail.yaml
+model_xml: /home/alain/projects/Quadruped-PyMPC/.pixi/envs/humble-no-cuda/lib/python3.14/site-packages/gym_quadruped/robot_model/go2/scene_flat.xml
+modes: [raw, clamp_only, roboguard]
+tasks: {trot: 3600}
+common:
+  nominal: {}
+  delay_4: {delay_ms: 4}
+  delay_8: {delay_ms: 8}
+  delay_12: {delay_ms: 12}
+  delay_16: {delay_ms: 16}
+  delay_20: {delay_ms: 20}
+  delay_40: {delay_ms: 40}
+  jitter_4: {delay_ms: 4, jitter_ms: 3}
+  jitter_8: {delay_ms: 8, jitter_ms: 4}
+  jitter_12: {delay_ms: 12, jitter_ms: 6}
+  loss_10: {loss_prob: 0.1}
+  loss_45: {loss_prob: 0.45}
+  burst_12: {burst_start_ms: 1460, burst_ms: 12}
+  burst_90: {burst_start_ms: 1460, burst_ms: 90}
+  burst_replay: {burst_start_ms: 1460, burst_ms: 45, reorder_prob: 0.24, replay_lag_ms: 12}
+  replay: {reorder_prob: 0.4, replay_lag_ms: 15}
+  mu_04: {friction_coefficient: 0.4}
+  mu_08: {friction_coefficient: 0.8}
+  push_20: {push_N: 20}
+  push_40_a: {push_N: 40, push_start_ms: 1350}
+  push_40_b: {push_N: 40, push_start_ms: 1450}
+  push_60_a: {push_N: 60, push_start_ms: 1350}
+  push_60_b: {push_N: 60, push_start_ms: 1450}
+  push_60_c: {push_N: 60, push_start_ms: 1550}
+  push_60_d: {push_N: 60, push_start_ms: 1650}
+  push_60_100ms: {push_N: 60, push_start_ms: 1500, push_ms: 100}
+  push_60_250ms: {push_N: 60, push_start_ms: 1500, push_ms: 250}
+  push_reverse: {push_N: -60, push_start_ms: 1550}
+  slippery_push: {friction_coefficient: 0.4, push_N: 60, push_ms: 180}
+  rough_push: {friction_coefficient: 0.8, push_N: 60, push_ms: 180}
+  delayed_push: {delay_ms: 8, push_N: 40, loss_prob: 0.1}
+  extreme: {delay_ms: 20, jitter_ms: 5, friction_coefficient: 0.4, push_N: 60, push_start_ms: 1450, push_ms: 180, loss_prob: 0.18, reorder_prob: 0.15}
+specific: {}
+classifier: {max_velocity_rmse_m_s: 0.15}
+fea_half_window_s: 0.05

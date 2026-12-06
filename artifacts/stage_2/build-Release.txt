@@ -1,0 +1,10 @@
+Consolidate compiler generated dependencies of target roboguard_core
+[ 40%] Built target roboguard_core
+Consolidate compiler generated dependencies of target roboguard_bench
+Consolidate compiler generated dependencies of target roboguard_py
+Consolidate compiler generated dependencies of target roboguard_smoke
+[ 53%] Built target roboguard_bench
+[ 66%] Built target roboguard_py
+[ 86%] Built target roboguard_smoke
+Consolidate compiler generated dependencies of target allocation_test
+[100%] Built target allocation_test

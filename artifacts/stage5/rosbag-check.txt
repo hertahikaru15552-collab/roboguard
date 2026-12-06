@@ -1,0 +1,3 @@
+nominal states=3600 raw_plans=3600 verified_controls=3600 verified_telemetry=3600 post_trial_feedback_timeout=1
+delay_8 states=3600 raw_plans=3592 verified_controls=3600 verified_telemetry=3600 post_trial_feedback_timeout=1
+burst_replay states=3600 raw_plans=3555 verified_controls=3600 verified_telemetry=3600 post_trial_feedback_timeout=1

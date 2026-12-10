@@ -3,10 +3,10 @@ window.RG = (() => {
   const data=window.RG_DATA;
   const modes=["raw","clamp_only","roboguard"];
   const names={raw:"Raw",clamp_only:"ClampOnly",roboguard:"RoboGuard"};
-  const palette={raw:"#427fac",clamp_only:"#bd8035",roboguard:"#15876b"};
-  const darkPalette={raw:"#8ec4ef",clamp_only:"#ebbb79",roboguard:"#83edc3"};
+  const palette={raw:"#637890",clamp_only:"#ae752c",roboguard:"#2469cc"};
+  const darkPalette={raw:"#d1dcee",clamp_only:"#ffc179",roboguard:"#6dbaff"};
   const states=["INIT","IDLE","ACTIVE","DEGRADED","SAFE_DAMPING","ESTOP"];
-  const bandColors=["#edf0f2","#e0e5eb","#e1f2e9","#ffedc3","#dce6f7","#f6d9d7"];
+  const bandColors=["#edf0f2","#e0e5eb","#e9f4ff","#ffedc3","#dddff7","#f6d9d7"];
   const tasks={tilted_wipe:"斜面擦拭",near_singular:"近腕奇异",trot:"对角小跑"};
   const cases={combined:"组合故障",replay:"旧包重放",delay_60:"60 ms 延迟",burst_replay:"断连与重放",delay_20:"20 ms 延迟",push_60_250ms:"60 N 侧推 · 250 ms"};
   const paths={

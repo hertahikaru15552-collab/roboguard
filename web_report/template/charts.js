@@ -27,9 +27,9 @@ RG.charts=(()=>{
     let body=txt(l,12,unit)+txt(w-r,h-3,"t / s","end");
     for(const [a,b,state] of c.bands){
       const s=Math.max(a,t0),e=Math.min(b,t1);
-      if(e>s)body+=rect(x(s),top,x(e)-x(s),bottom-top,dark?["#28434a","#34434e","#1b3e3e","#474332","#334659","#54393c"][state]:bandColors[state]);
+      if(e>s)body+=rect(x(s),top,x(e)-x(s),bottom-top,dark?["#293d59","#39465b","#1d3e6a","#504336","#394368","#54393c"][state]:bandColors[state]);
     }
-    const grid=dark?"#416061":"#c9d6d1";
+    const grid=dark?"#506c91":"#c6d6ea";
     for(let i=0;i<=4;i++){
       const v=ymin+i*(ymax-ymin)/4;
       body+=line(l,y(v),w-r,y(v),grid,'stroke-dasharray="3 4"')+txt(l-8,y(v)+4,fmt(v,2),"end");
@@ -71,7 +71,7 @@ RG.charts=(()=>{
     let body=txt(l,13,unit+(log?" · log₁₀(1+x)":""));
     for(let k=0;k<=4;k++){
       const v=log?10**(limit*k/4)-1:limit*k/4;
-      body+=line(l,y(v),w-r,y(v),"#d7e1dd",'stroke-dasharray="3 3"')+txt(l-7,y(v)+4,fmt(v,2),"end");
+      body+=line(l,y(v),w-r,y(v),"#d6e1f0",'stroke-dasharray="3 3"')+txt(l-7,y(v)+4,fmt(v,2),"end");
     }
     labels.forEach((s,i)=>{
       if(labels.length<=8||i%2===0)body+=txt(l+step*(i+.5),bottom+18,s,"middle");

@@ -17,7 +17,7 @@ RG.views=(()=>{
     const c=data.cases.find(c=>c.condition==="burst_replay");
     const asyncFrames=Math.min(...polled.map(r=>r.frames)),matches=Math.min(...polled.map(r=>r.offline_fsm_match));
     const bench=data.bench.default, twelve=bench.find(r=>r.dof===12);
-    const colors={pass:"#65ac90",warn:"#dcad55",fail:"#c78472"},keys=["pass","warn","fail"],titles=["正常完成","降级完成","未达任务判据"];
+    const colors={pass:"#588bd5",warn:"#dcad55",fail:"#c78472"},keys=["pass","warn","fail"],titles=["正常完成","降级完成","未达任务判据"];
     main.innerHTML=mast("SYSTEM OVERVIEW","跨机型诊断总览","UR5e 与 Go2 闭环仿真的力矩保护、时序一致性与机械载荷。")+
     `<div class="kpis">${card("matrix","闭环运行",`${all.length}<em>组</em>`,Object.entries(data.matrix).map(([m,r])=>m+" "+r.length).join("　/　"))}
     ${card("bench","12 轴 · 1 kHz · P99",fmt(twelve.p99_us)+"<em>µs</em>",bench.map(r=>r.dof+" 轴 "+fmt(r.p50_us)+" / "+fmt(r.p99_us)).join("　")+"　(P50 / P99，µs)")}
@@ -62,7 +62,7 @@ RG.views=(()=>{
       const group=modes.map(m=>rows.find(r=>r.task===t&&r.condition===cond&&r.mode===m));
       if(!group[0])return '<td class="hint">—</td>';
       return `<td><div class="triplet">${group.map(r=>{
-        const val=r[ui.heat],heat=ui.heat==="status"?"transparent":`hsl(${173-150*Math.log1p(val)/(Math.log1p(limits[t])||1)} 55% 44%)`;
+        const val=r[ui.heat],heat=ui.heat==="status"?"transparent":`hsl(216 68% ${86-50*Math.log1p(val)/(Math.log1p(limits[t])||1)}%)`;
         const text=ui.heat==="status"?r.label:fmt(val,2);
         return `<button data-task="${t}" data-case="${cond}" data-mode="${r.mode}" class="chip ${grade(r.label)} ${ui.mode!=="all"&&ui.mode!==r.mode?"dim":""}" style="--heat:${heat}" title="${esc(names[r.mode]+" · "+r.label+" · RMSE "+fmt(r.tracking_rmse_mm??r.velocity_rmse_m_s)+(t==="trot"?" m/s":" mm")+" · D_rel(p=3) "+fmt(r.applied_D_rel_p3)+" · "+r.reason)}">${esc(text)}</button>`;
       }).join("")}</div></td>`;
